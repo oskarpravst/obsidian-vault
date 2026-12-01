@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="190" viewBox="0 0 520 190" font-family="Helvetica, Arial, sans-serif">
+<rect x="60" y="40" width="34" height="110" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="60" y1="95.0" x2="94" y2="95.0" stroke="#3b82f6" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="77.0" y="60" text-anchor="middle" fill="#3b82f6" font-size="15">N</text>
+<text x="77.0" y="142" text-anchor="middle" fill="#3b82f6" font-size="15">S</text>
+<rect x="260" y="40" width="34" height="110" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="260" y1="95.0" x2="294" y2="95.0" stroke="#3b82f6" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="277.0" y="60" text-anchor="middle" fill="#3b82f6" font-size="15">N</text>
+<text x="277.0" y="142" text-anchor="middle" fill="#3b82f6" font-size="15">S</text>
+<line x1="110" y1="50" x2="237.0" y2="50.0" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="245,50 237.0,46.0 237.0,54.0" fill="#ef4444"/>
+<line x1="245" y1="50" x2="118.0" y2="50.0" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="110,50 118.0,54.0 118.0,46.0" fill="#ef4444"/>
+<text x="178" y="38" text-anchor="middle" fill="#ef4444" font-size="13">repel (odboj)</text>
+<line x1="110" y1="140" x2="237.0" y2="140.0" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="245,140 237.0,136.0 237.0,144.0" fill="#ef4444"/>
+<line x1="245" y1="140" x2="118.0" y2="140.0" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="110,140 118.0,144.0 118.0,136.0" fill="#ef4444"/>
+<text x="178" y="168" text-anchor="middle" fill="#ef4444" font-size="13">repel (odboj)</text>
+<line x1="105" y1="135" x2="237.94816023976975" y2="63.777771300123355" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="245,60 236.1,60.3 239.8,67.3" fill="#10b981"/>
+<line x1="245" y1="135" x2="112.05183976023025" y2="63.77777130012335" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="105,60 110.2,67.3 113.9,60.3" fill="#10b981"/>
+<text x="178" y="118" text-anchor="middle" fill="#10b981" font-size="13">attract</text>
+<text x="178" y="132" text-anchor="middle" fill="#10b981" font-size="12">(privlak)</text>
+<line x1="370" y1="150" x2="370.0" y2="58.0" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="370,50 366.0,58.0 374.0,58.0" fill="#f59e0b"/>
+<text x="382.0" y="95" fill="#f59e0b" font-size="16" xml:space="preserve"><tspan font-size="16">p</tspan><tspan font-size="12" dy="4">m</tspan></text>
+<line x1="382.7" y1="79.8" x2="388.7" y2="79.8" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="390.7,79.8 386.7,77.4 386.7,82.2" fill="#f59e0b"/>
+<text x="382" y="118" text-anchor="start" fill="#8c8c8c" font-size="13">magnetic dipole</text>
+<text x="382" y="136" text-anchor="start" fill="#8c8c8c" font-size="13">[A m²]</text>
+</svg>

@@ -256,6 +256,7 @@ $$\tilde{M}([0, 0]) = [0, 1, 1, 1]$$
 - [[2026-10-15 - Complete Normal Forms and Logic Functions - 2]]: minterms, maxterms and $\nabla$ (sum modulo 2)
 - [[2026-10-22 - Veitch Diagrams, Shannon Expansion and Decomposition - 3]]: separation is the [[Shannon Expansion|Shannon expansion]] by one variable
 - [[Symmetric Switching Function]], [[Veitch Diagram]], [[Minterm]], [[Maxterm]], [[Truth Table]], [[Exclusive Or]], [[Matrix Transpose]]
+- Exercises: [[Sources/introduction_to_digital_circuits/vaje/vaja7/vaje 7.pdf|vaje 7]]
 
 ## Sources
 
