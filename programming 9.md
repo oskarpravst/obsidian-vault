@@ -158,6 +158,90 @@ public boolean equals(Object obj) {
 ```
 
 
+za tabele to ne velja
+```java
+jshell> int[] a = {1, 2, 3};
+a ==> int[3] { 1, 2, 3 }
+
+jshell> int[] b = {1, 2, 3};
+b ==> int[3] { 1, 2, 3 }
+
+jshell> a == b;
+$3 ==> false
+
+jshell> a.equals(b);
+$4 ==> false
+```
+
+Metoda hashcode
+
+ ```java
+ 
+ Object a = new Object();
+ a.toString()
+ 
+ a.hashCode()
+ 
+ 
+ ```
+
+
+hashcode se izracuna na podlagi pomnilniskega naslova - z njim je povezana
+```java
+
+public int hashCode() {
+	return 60 ** this.ura + this.minuta;
+}
+
+```
+
+bolj splosna :
+
+hash code po atributih in vtezi(prastevila)
+prastevila, da je manjsa verjetnost da bi dobili isti rezultat
+
+
+```java
+public class TestObject {
+    public static void main(String[] args) {
+        Object[] objekti = {
+            new Cas(10, 20),
+            "Dober dan!",
+            new int[]{1, 2, 3},
+            new Pravokotnik(3.0, 4.0)
+        };
+
+        for (Object obj: objekti) {
+            System.out.println(obj);
+        }
+    }
+}
+```
+
+kje pa so primitivni tipi? niso del te zgodbe
+
+-> ovojni tipi- normalni razredi 
+
+
+```java
+int a = 42;
+Integer b = Integer.valueOf(42);
+```
+
+samodejno pretvarjanje(auto(un)boxing)
+
+prevajalnik nam tukaj pomaga: 
+
+```java
+int a = 20;
+Integer c = a; // tukaj da prevajalnik avtomatsko Integer.valueOf(...);
+```
+
+```java
+int d = c; // tukaj da .intValue();
+
+```
+
 ## Code
 
 
