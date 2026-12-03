@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" font-family="Helvetica, Arial, sans-serif">
+<line x1="50" y1="130" x2="372.0" y2="130.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="380,130 372.0,126.0 372.0,134.0" fill="#8c8c8c"/>
+<line x1="60" y1="140" x2="60.0" y2="28.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="60,20 56.0,28.0 64.0,28.0" fill="#8c8c8c"/>
+<line x1="60" y1="126" x2="60" y2="134" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="60" y="150" text-anchor="middle" fill="#8c8c8c" font-size="13">0</text>
+<line x1="100" y1="126" x2="100" y2="134" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="100" y="150" text-anchor="middle" fill="#8c8c8c" font-size="13">1</text>
+<line x1="140" y1="126" x2="140" y2="134" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="140" y="150" text-anchor="middle" fill="#8c8c8c" font-size="13">2</text>
+<line x1="180" y1="126" x2="180" y2="134" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="180" y="150" text-anchor="middle" fill="#8c8c8c" font-size="13">3</text>
+<line x1="220" y1="126" x2="220" y2="134" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="220" y="150" text-anchor="middle" fill="#8c8c8c" font-size="13">4</text>
+<line x1="260" y1="126" x2="260" y2="134" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="260" y="150" text-anchor="middle" fill="#8c8c8c" font-size="13">5</text>
+<line x1="300" y1="126" x2="300" y2="134" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="300" y="150" text-anchor="middle" fill="#8c8c8c" font-size="13">6</text>
+<line x1="340" y1="126" x2="340" y2="134" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="340" y="150" text-anchor="middle" fill="#8c8c8c" font-size="13">7</text>
+<text x="52" y="55" text-anchor="end" fill="#8c8c8c" font-size="13">1</text>
+<text x="52" y="95" text-anchor="end" fill="#8c8c8c" font-size="13">0</text>
+<polyline points="60,90 100,90 100,50 220,50 220,90 260,90 260,50 340,50" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="352" y="55" text-anchor="start" fill="#3b82f6" font-size="16">…</text>
+<text x="32" y="30" text-anchor="end" fill="#8c8c8c" font-size="15">x(t)</text>
+<line x1="120.0" y1="170" x2="272.0" y2="170.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="280.0,170 272.0,166.0 272.0,174.0" fill="#8c8c8c"/>
+<text x="200.0" y="188" text-anchor="middle" fill="#8c8c8c" font-size="13">time (čas)</text>
+</svg>

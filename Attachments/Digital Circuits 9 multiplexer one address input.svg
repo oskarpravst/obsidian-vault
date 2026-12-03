@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="200" viewBox="0 0 330 200" font-family="Helvetica, Arial, sans-serif">
+<polyline points="110,20 190,40 190,110 110,130 110,20" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="150.0" y="81.0" text-anchor="middle" fill="#3b82f6" font-size="18">MX</text>
+<line x1="40" y1="52.083333333333336" x2="102.0" y2="52.083333333333336" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="110,52.083333333333336 102.0,48.1 102.0,56.1" fill="#8c8c8c"/>
+<text x="115.0" y="57.083333333333336" fill="#8c8c8c" font-size="13" xml:space="preserve"><tspan font-size="13">k</tspan><tspan font-size="9" dy="4">0</tspan></text>
+
+<text x="11.4" y="57.083333333333336" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">x</tspan><tspan font-size="10" dy="4">2</tspan></text>
+
+<line x1="40" y1="97.91666666666667" x2="102.0" y2="97.91666666666667" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="110,97.91666666666667 102.0,93.9 102.0,101.9" fill="#8c8c8c"/>
+<text x="115.0" y="102.91666666666667" fill="#8c8c8c" font-size="13" xml:space="preserve"><tspan font-size="13">k</tspan><tspan font-size="9" dy="4">1</tspan></text>
+
+<text x="3.6" y="102.91666666666667" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">x̄</tspan><tspan font-size="10" dy="4">2</tspan></text>
+
+<line x1="150.0" y1="160.0" x2="150.0" y2="129.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="150.0,121.0 146.0,129.0 154.0,129.0" fill="#8c8c8c"/>
+<text x="143.7" y="176.0" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">x</tspan><tspan font-size="10" dy="4">1</tspan></text>
+
+<line x1="190" y1="75.0" x2="237.0" y2="75.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="245,75.0 237.0,71.0 237.0,79.0" fill="#f59e0b"/>
+<text x="252.0" y="80.0" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">y</tspan></text>
+
+</svg>

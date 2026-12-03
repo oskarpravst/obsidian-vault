@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="260" viewBox="0 0 550 260" font-family="Helvetica, Arial, sans-serif">
+<polyline points="270,20 360,50 360,160 270,190 270,20" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="315.0" y="111.0" text-anchor="middle" fill="#3b82f6" font-size="18">MX</text>
+<line x1="210" y1="47.04545454545454" x2="262.0" y2="47.04545454545454" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="270,47.04545454545454 262.0,43.0 262.0,51.0" fill="#8c8c8c"/>
+<text x="275.0" y="52.04545454545454" fill="#8c8c8c" font-size="13" xml:space="preserve"><tspan font-size="13">k</tspan><tspan font-size="9" dy="4">0</tspan></text>
+
+<text x="58.7" y="52.04545454545454" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">f(0, 0, …, 0, x</tspan><tspan font-size="10" dy="4">a+1</tspan><tspan font-size="14" dy="-4">, …, x</tspan><tspan font-size="10" dy="4">n</tspan><tspan font-size="14" dy="-4">)</tspan></text>
+
+<line x1="210" y1="85.68181818181817" x2="262.0" y2="85.68181818181817" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="270,85.68181818181817 262.0,81.7 262.0,89.7" fill="#8c8c8c"/>
+<text x="275.0" y="90.68181818181817" fill="#8c8c8c" font-size="13" xml:space="preserve"><tspan font-size="13">k</tspan><tspan font-size="9" dy="4">1</tspan></text>
+
+<text x="240.0" y="129.3181818181818" text-anchor="middle" fill="#8c8c8c" font-size="16">⋮</text>
+<line x1="210" y1="162.95454545454544" x2="262.0" y2="162.95454545454544" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="270,162.95454545454544 262.0,159.0 262.0,167.0" fill="#8c8c8c"/>
+<text x="275.0" y="167.95454545454544" fill="#8c8c8c" font-size="13" xml:space="preserve"><tspan font-size="13">k</tspan><tspan font-size="9" dy="4">2ᵃ−1</tspan></text>
+
+<text x="58.7" y="167.95454545454544" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">f(1, 1, …, 1, x</tspan><tspan font-size="10" dy="4">a+1</tspan><tspan font-size="14" dy="-4">, …, x</tspan><tspan font-size="10" dy="4">n</tspan><tspan font-size="14" dy="-4">)</tspan></text>
+
+<line x1="282.85714285714283" y1="225.71428571428572" x2="282.85714285714283" y2="194.71428571428572" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="282.85714285714283,186.71428571428572 278.9,194.7 286.9,194.7" fill="#8c8c8c"/>
+<text x="276.6" y="241.71428571428572" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">x</tspan><tspan font-size="10" dy="4">1</tspan></text>
+
+<line x1="304.2857142857143" y1="218.57142857142858" x2="304.2857142857143" y2="187.57142857142858" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="304.2857142857143,179.57142857142858 300.3,187.6 308.3,187.6" fill="#8c8c8c"/>
+<text x="298.0" y="234.57142857142858" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">x</tspan><tspan font-size="10" dy="4">2</tspan></text>
+
+<text x="325.7142857142857" y="201.42857142857142" text-anchor="middle" fill="#8c8c8c" font-size="16">…</text>
+<line x1="347.1428571428571" y1="204.28571428571428" x2="347.1428571428571" y2="173.28571428571428" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="347.1428571428571,165.28571428571428 343.1,173.3 351.1,173.3" fill="#8c8c8c"/>
+<text x="340.8" y="220.28571428571428" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">x</tspan><tspan font-size="10" dy="4">a</tspan></text>
+
+<line x1="360" y1="105.0" x2="407.0" y2="105.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="415,105.0 407.0,101.0 407.0,109.0" fill="#f59e0b"/>
+<text x="422.0" y="110.0" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">y</tspan></text>
+
+<text x="225" y="108" text-anchor="start" fill="#8c8c8c" font-size="15"></text>
+<polyline points="450,30 460,30 460,190 450,190" stroke="#a855f7" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="468.0" y="115" fill="#a855f7" font-size="13" xml:space="preserve"><tspan font-size="13">2ᵃ inputs</tspan></text>
+
+</svg>

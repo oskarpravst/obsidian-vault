@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="100" viewBox="0 0 320 100" font-family="Helvetica, Arial, sans-serif">
+<path d="M 120,20 L 150.0,20 A 30.0,30.0 0 0 1 150.0,80 L 120,80 Z" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="70" y1="35" x2="120" y2="35" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="61" y="40" text-anchor="end" fill="#8c8c8c" font-size="15">x₁(t)</text>
+<line x1="70" y1="65" x2="120" y2="65" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="61" y="70" text-anchor="end" fill="#8c8c8c" font-size="15">x₂(t)</text>
+<line x1="180" y1="50.0" x2="210" y2="50.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<text x="216" y="55.0" text-anchor="start" fill="#f59e0b" font-size="15">x₁(t) x₂(t)</text>
+</svg>

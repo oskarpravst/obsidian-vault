@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" font-family="Helvetica, Arial, sans-serif">
+<line x1="30" y1="140" x2="337.0" y2="140.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="345,140 337.0,136.0 337.0,144.0" fill="#8c8c8c"/>
+<text x="348" y="152" text-anchor="start" fill="#8c8c8c" font-size="15">t</text>
+<line x1="40" y1="145" x2="40" y2="50" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polyline points="40,110 90,110 90,70 150,70 150,110 180,110 180,70 210,70 210,110 240,110 240,70 330,70" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="30" y="95" text-anchor="end" fill="#8c8c8c" font-size="15">x</text>
+<line x1="90" y1="30" x2="90.0" y2="52.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="90,60 94.0,52.0 86.0,52.0" fill="#f59e0b"/>
+<line x1="150" y1="30" x2="150.0" y2="52.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="150,60 154.0,52.0 146.0,52.0" fill="#f59e0b"/>
+<line x1="180" y1="30" x2="180.0" y2="52.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="180,60 184.0,52.0 176.0,52.0" fill="#f59e0b"/>
+<line x1="210" y1="30" x2="210.0" y2="52.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="210,60 214.0,52.0 206.0,52.0" fill="#f59e0b"/>
+<line x1="240" y1="30" x2="240.0" y2="52.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="240,60 244.0,52.0 236.0,52.0" fill="#f59e0b"/>
+<text x="165" y="20" text-anchor="middle" fill="#f59e0b" font-size="13">changes (spremembe)</text>
+<text x="65" y="104" text-anchor="middle" fill="#8c8c8c" font-size="12">0</text>
+<text x="120" y="64" text-anchor="middle" fill="#8c8c8c" font-size="12">1</text>
+<text x="165" y="104" text-anchor="middle" fill="#8c8c8c" font-size="12">0</text>
+<text x="195" y="64" text-anchor="middle" fill="#8c8c8c" font-size="12">1</text>
+<text x="225" y="104" text-anchor="middle" fill="#8c8c8c" font-size="12">0</text>
+<text x="285" y="64" text-anchor="middle" fill="#8c8c8c" font-size="12">1</text>
+<polyline points="400,90 440,90 460,60 510,60" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="425" y="84" text-anchor="middle" fill="#8c8c8c" font-size="12">0</text>
+<text x="490" y="54" text-anchor="middle" fill="#8c8c8c" font-size="12">1</text>
+<line x1="450" y1="30" x2="450.0" y2="62.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="450,70 454.0,62.0 446.0,62.0" fill="#f59e0b"/>
+<text x="450" y="24" text-anchor="middle" fill="#f59e0b" font-size="15">ˈx</text>
+<polyline points="400,120 440,120 460,150 510,150" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="425" y="114" text-anchor="middle" fill="#8c8c8c" font-size="12">1</text>
+<text x="490" y="144" text-anchor="middle" fill="#8c8c8c" font-size="12">0</text>
+<line x1="450" y1="175" x2="450.0" y2="148.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="450,140 446.0,148.0 454.0,148.0" fill="#f59e0b"/>
+<text x="450" y="192" text-anchor="middle" fill="#f59e0b" font-size="15">xˈ</text>
+<text x="530" y="80" text-anchor="start" fill="#8c8c8c" font-size="12">rising edge</text>
+<text x="530" y="94" text-anchor="start" fill="#8c8c8c" font-size="11">(prva fronta)</text>
+<text x="530" y="140" text-anchor="start" fill="#8c8c8c" font-size="12">falling edge</text>
+<text x="530" y="154" text-anchor="start" fill="#8c8c8c" font-size="11">(zadnja fronta)</text>
+</svg>
