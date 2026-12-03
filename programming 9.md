@@ -74,6 +74,89 @@ Izrecna pretvorba tipa
 potrebujemo ko imamo kazalec nekega nadtipa(Lik), za katerega vemo da kaze na objekt podtipa (Pravokotnik). 
 
 pravilo: prevajalnik pusti pretvorbe, ce je ciljni tip enak izvornemu tipu, ali nadtip ali podtip
+```java
+public class TestLik {
+    public static void main(String[] args) {
+        Lik l = new Pravokotnik(1.0, 2.0);
+        Pravokotnik p = (Pravokotnik) l;
+        String s = (String) l;
+    }
+}
+
+TestLik.java:5: error: incompatible types: Lik cannot be converted to String
+        String s = (String) l;
+                            ^
+	1 error
+```
+
+```java
+to je neuporabno ampak se prevede 
+Pravokotnik q = new Pravokotnik(3.0, 4.0);
+        Lik t = (Lik) q;
+```
+
+na izpitu:
+```java
+Kvadrat k = (Kvadrat) l;
+Kvadrat je podtip lika
+pri izvajanju pa je ClassCastExeption
+```
+
+Razred Object
+
+nadrazred vseh razredov v javi
+
+```java
+int[] t = ...;
+Object o = t;
+
+```
+
+object ima veliko metod, zanimajo nas:
+- public String toString()
+- public boolean equals(Object obj)
+- public int hashCode()
+
+Metoda toString
+
+vrne niz, ki vsebuje 3 stvari - tip objekta, @, neka stevilo ki se zracuna na podlagi pomnilniskega naslova
+
+```java
+jshell> int[] t = {1, 2, 3};
+t ==> int[3] { 1, 2, 3 }
+
+jshell> System.out.println(t.toString());
+[I@17f052a3
+
+```
+
+metoda ki sprejme tip Object lahko ji damo vse (razen primitivne tipe)
+to smo naredili z v Cas
+
+
+Metoda equals
+primerja dva objekta med sabo- primerjanje ali imasta kazalca isto vrednost 
+
+```java
+a == b
+a.equals(b)
+```
+dobili bomo isto stvar
+
+lahko pa metodo equals redefiniramo
+```java
+@Override
+public boolean equals(Object obj) {
+	if (this == obj) {
+		return true;
+	}
+	if (!(obj instanceof Cas)) {
+		return false:
+	}
+	Cas drugi = (Cas) obj; // zdej lahko dostopam do atributov tipa cas
+}
+```
+
 
 ## Code
 
