@@ -21,6 +21,10 @@ vsi kazalci morajo biti skupnega nadtipa(Lik)
 Abstraktna metoda
 abstrakten razred - ne moremo izdelovati njegovih objektov
 
+metod ploscina in obseg nam ni treba redefinirati, ker se podedujeta od razreda Pravokotnik
+
+dedovanje na izpitu nas muci
+
 ## Code
 
 
