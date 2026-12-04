@@ -64,35 +64,9 @@ $$\neg \;>\; \land \;>\; \lor \;>\; \Rightarrow \;>\; \Leftrightarrow$$
 
 #### Construction tree (*konstrukcijsko drevo*)
 
-**Example 1:** $p \land q$
+**Example 1:** $p \land q$; **Example 2:** $\neg p \Rightarrow p$; **Example 3:** $q \land (p \Rightarrow \neg r)$
 
-```
-p     q
- \   /
- p ∧ q
-```
-
-**Example 2:** $\neg p \Rightarrow p$
-
-```
-p
-|
-¬p      p
-  \    /
- ¬p ⇒ p
-```
-
-**Example 3:** $q \land (p \Rightarrow \neg r)$
-
-```
-q        p        r
-|        |        |
-|        |       ¬r
-|         \      /
-|        (p ⇒ ¬r)
- \        /
-q ∧ (p ⇒ ¬r)
-```
+![[Discrete structures 1 construction trees.svg]]
 
 - **Occurrence** (*nastopanje*): $I$ occurs in $J$ if $I$ can be found as a node in the construction tree of $J$.
 - **Depth** (*globina*, here $3$): the longest path from top to bottom.
@@ -104,13 +78,7 @@ q ∧ (p ⇒ ¬r)
 
 By convention, this is $(p \Rightarrow q) \Rightarrow r$:
 
-```
-p     q
- \   /
- p ⇒ q     r
-     \    /
- p ⇒ q ⇒ r
-```
+![[Discrete structures 1 tree p implies q implies r.svg]]
 
 > **Watch out!** $q \Rightarrow r$ **does not occur** in this formula.
 > To check whether a subformula occurs, check the construction tree.

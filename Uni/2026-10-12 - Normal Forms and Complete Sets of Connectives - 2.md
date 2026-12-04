@@ -347,6 +347,8 @@ $$
 
 We have 4 TB of data on $4 \times 1$ TB disks.
 
+![[Discrete structures 2 RAID 5.svg]]
+
 - **Redundancy with a backup** (mirroring every disk): $8 \times 1$ TB → 800 €. A broken disk is restored from its copy.
 - **RAID 5**: 5 disks → 500 €. Disks $p_1, \dots, p_4$ hold the data, and the extra disk is chosen so that
 

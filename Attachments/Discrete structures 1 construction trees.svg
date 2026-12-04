@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" font-family="Helvetica, Arial, sans-serif">
+<text x="20" y="22" text-anchor="start" fill="#8c8c8c" font-size="13">Example 1</text>
+<text x="45" y="60" text-anchor="middle" fill="#8c8c8c" font-size="15">p</text>
+<text x="115" y="60" text-anchor="middle" fill="#8c8c8c" font-size="15">q</text>
+<line x1="50" y1="66" x2="66.83246206827062" y2="85.89290971704709" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="72,92 69.9,83.3 63.8,88.5" fill="#8c8c8c"/>
+<line x1="110" y1="66" x2="93.16753793172938" y2="85.89290971704709" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="88,92 96.2,88.5 90.1,83.3" fill="#8c8c8c"/>
+<text x="80" y="110" text-anchor="middle" fill="#f59e0b" font-size="15">p ∧ q</text>
+<text x="190" y="22" text-anchor="start" fill="#8c8c8c" font-size="13">Example 2</text>
+<text x="215" y="50" text-anchor="middle" fill="#8c8c8c" font-size="15">p</text>
+<line x1="215" y1="56" x2="215.0" y2="68.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="215,76 219.0,68.0 211.0,68.0" fill="#8c8c8c"/>
+<text x="215" y="94" text-anchor="middle" fill="#3b82f6" font-size="15">¬p</text>
+<text x="285" y="94" text-anchor="middle" fill="#8c8c8c" font-size="15">p</text>
+<line x1="220" y1="100" x2="236.83246206827062" y2="119.89290971704709" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="242,126 239.9,117.3 233.8,122.5" fill="#8c8c8c"/>
+<line x1="280" y1="100" x2="263.1675379317294" y2="119.89290971704709" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="258,126 266.2,122.5 260.1,117.3" fill="#8c8c8c"/>
+<text x="250" y="144" text-anchor="middle" fill="#f59e0b" font-size="15">¬p ⇒ p</text>
+<text x="360" y="22" text-anchor="start" fill="#8c8c8c" font-size="13">Example 3</text>
+<text x="380" y="50" text-anchor="middle" fill="#8c8c8c" font-size="15">q</text>
+<text x="460" y="50" text-anchor="middle" fill="#8c8c8c" font-size="15">p</text>
+<text x="535" y="50" text-anchor="middle" fill="#8c8c8c" font-size="15">r</text>
+<line x1="535" y1="56" x2="535.0" y2="68.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="535,76 539.0,68.0 531.0,68.0" fill="#8c8c8c"/>
+<text x="535" y="94" text-anchor="middle" fill="#3b82f6" font-size="15">¬r</text>
+<line x1="465" y1="56" x2="485.2944101906948" y2="112.47140226975941" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="488,120 489.1,111.1 481.5,113.8" fill="#8c8c8c"/>
+<line x1="530" y1="100" x2="517.3517178529796" y2="114.05364683002267" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="512,120 520.3,116.7 514.4,111.4" fill="#8c8c8c"/>
+<text x="500" y="138" text-anchor="middle" fill="#3b82f6" font-size="15">(p ⇒ ¬r)</text>
+<line x1="382" y1="56" x2="426.7508922715724" y2="156.68950761103795" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="430,164 430.4,155.1 423.1,158.3" fill="#8c8c8c"/>
+<line x1="490" y1="144" x2="466.6564023547028" y2="159.56239843019816" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="460,164 468.9,162.9 464.4,156.2" fill="#8c8c8c"/>
+<text x="445" y="182" text-anchor="middle" fill="#f59e0b" font-size="15">q ∧ (p ⇒ ¬r)</text>
+<text x="380" y="36" text-anchor="middle" fill="#a855f7" font-size="11">1</text>
+<text x="460" y="36" text-anchor="middle" fill="#a855f7" font-size="11">2</text>
+<text x="535" y="36" text-anchor="middle" fill="#a855f7" font-size="11">3</text>
+<text x="515" y="98" text-anchor="middle" fill="#a855f7" font-size="11">4</text>
+<text x="458" y="142" text-anchor="middle" fill="#a855f7" font-size="11">5</text>
+<text x="385" y="186" text-anchor="middle" fill="#a855f7" font-size="11">6</text>
+<text x="558" y="98" text-anchor="middle" fill="#10b981" font-size="12">1</text>
+<text x="550" y="142" text-anchor="middle" fill="#10b981" font-size="12">2</text>
+<text x="508" y="186" text-anchor="middle" fill="#10b981" font-size="12">3</text>
+<text x="360" y="212" text-anchor="start" fill="#a855f7" font-size="12">nodes 1–6: length (dolžina) = 6</text>
+<text x="360" y="228" text-anchor="start" fill="#10b981" font-size="12">levels 1–3: depth (globina) = 3</text>
+</svg>

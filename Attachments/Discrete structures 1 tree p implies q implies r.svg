@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="145" viewBox="0 0 360 145" font-family="Helvetica, Arial, sans-serif">
+<text x="30" y="30" text-anchor="middle" fill="#8c8c8c" font-size="15">p</text>
+<text x="100" y="30" text-anchor="middle" fill="#8c8c8c" font-size="15">q</text>
+<line x1="35" y1="36" x2="51.83246206827061" y2="55.89290971704708" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="57,62 54.9,53.3 48.8,58.5" fill="#8c8c8c"/>
+<line x1="95" y1="36" x2="78.16753793172938" y2="55.89290971704708" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="73,62 81.2,58.5 75.1,53.3" fill="#8c8c8c"/>
+<text x="65" y="80" text-anchor="middle" fill="#3b82f6" font-size="15">p ⇒ q</text>
+<text x="170" y="80" text-anchor="middle" fill="#8c8c8c" font-size="15">r</text>
+<line x1="75" y1="86" x2="98.95448733768146" y2="106.76055569265726" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="105,112 101.6,103.7 96.3,109.8" fill="#8c8c8c"/>
+<line x1="165" y1="86" x2="131.7075489304051" y2="107.64009319523669" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="125,112 133.9,111.0 129.5,104.3" fill="#8c8c8c"/>
+<text x="115" y="130" text-anchor="middle" fill="#f59e0b" font-size="15">p ⇒ q ⇒ r</text>
+<text x="210" y="30" text-anchor="start" fill="#ef4444" font-size="13">q ⇒ r does not occur</text>
+<text x="210" y="46" text-anchor="start" fill="#ef4444" font-size="12">(ne nastopi v izjavi)</text>
+</svg>

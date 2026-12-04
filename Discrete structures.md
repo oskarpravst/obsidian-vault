@@ -36,11 +36,59 @@ path:Uni [course:"Discrete structures"] task-todo:/\[ \]\s+\S/
 
 ## Exam
 
+1st colloquium (*1. kolokvij*): **2026-12-09**. Recent papers have 4 problems × 25 points in 90 min, with 1 A4 formula sheet and no electronic devices. **Scope not confirmed yet** (in Physics and Calculus it was "everything up to what the vaje cover the week before"): ask at vaje or check učilnica. Past papers never had partial orders, functions, cardinality or number theory; relations appear in 4 of the last 6 papers.
+
 ### Topics
+
+- Propositional logic: laws, tautology/contradiction, an unknown expression $X$ — [[2026-10-05 - Propositional Logic - 1]], vaje 1–2
+- Connectives and complete sets: normal forms, preserving constants, Post's closed classes — [[2026-10-12 - Normal Forms and Complete Sets of Connectives - 2]], vaje 3 (also [[2026-10-29 - Functionally Complete Systems and Closed Classes - 4]] in Digital Circuits)
+- Valid arguments (*sklepi*): proof with inference rules, conditional proof (PS), proof by contradiction (RA), counterexample — [[2026-10-19 - Valid Arguments and Inference Rules - 3]], vaje 4
+- Predicate logic: equivalent formulas, laws of quantifiers, interpretation as a counterexample, prenex form — [[2026-10-26 - Predicate Formulas, Scope of Quantifiers and Laws of Predicate Logic - 4]], [[2026-11-02 - Prenex Normal Form, Sets and Russell's Paradox - 5]], vaje 5
+- Sets: identities and inclusions, equations and systems with an unknown $X$ — [[2026-11-02 - Prenex Normal Form, Sets and Russell's Paradox - 5]], [[2026-11-09 - Set Equations, Cartesian Product and Relations - 6]], vaje 6–7
+- Relations: properties, graph, powers $R^n$, equivalence relations and classes — [[2026-11-09 - Set Equations, Cartesian Product and Relations - 6]], [[2026-11-16 - Graph of a Relation, Operations, Closures and Equivalence Relations - 7]], vaje 8
+- (Only if in scope) partial orders, Hasse diagrams, functions — [[2026-11-23 - Partial Orders, Functions and Cardinality of Sets - 8]], vaje 9
 
 ### Typical problems
 
+Based on the 1st colloquia 2019–2025 (6 papers, 24 problems). Each paper has 4 problems from these 5 types:
+
+1. **Connectives** (4/6: 2021, 2022, 2023, 2025): a new 2-, 3- or 4-place connective. Which constants does it preserve, express $1$, $p \Rightarrow q$, $p \land q$, … with it, which sets are complete. Or an unknown expression $X(p, q)$ that makes a given expression a tautology/contradiction (2021, 2022).
+2. **Valid argument** (5/6: 2019, 2020, 2022, 2023, 2025): the same premises with 2–3 conclusions. Prove the valid ones (often with PS/RA) and find all counterexamples for the others.
+3. **Predicate logic** (4/6: 2019, 2020, 2022, 2023): prove two formulas are equivalent with the laws, and give an interpretation (often on $\mathbb{N}$) where two formulas differ or a formula is false.
+4. **Sets** (5/6: 2019, 2020, 2021, 2023, 2025): a system of set equations with $X$ (conditions for solvability, all solutions) or a set identity/inclusion with $+$ and $\setminus$ (counterexample, then the extra condition under which it holds).
+5. **Relations** (4/6: 2019, 2020, 2021, 2025): properties of a relation given by a rule, equivalence classes ($[0]_R$, how many classes), or powers of a relation from its graph ($R^4$, $R^{2025}$).
+
+Older papers (2009–2018) follow the same pattern.
+
 ### Past exams
+
+- 1st colloquia 2019–2025 (no solutions): [[Sources/discrete_structures/stariKolokviji/dsuni-kolokvij-2526-1.pdf|2025/26]], [[Sources/discrete_structures/stariKolokviji/dsuni-kolokvij-2324-1.pdf|2023/24]], [[Sources/discrete_structures/stariKolokviji/dsuni-kolokvij-2223-1.pdf|2022/23]], [[Sources/discrete_structures/stariKolokviji/dsuni-kolokvij-2122-1.pdf|2021/22]], [[Sources/discrete_structures/stariKolokviji/dsuni-k1-2021.pdf|2020/21]], [[Sources/discrete_structures/stariKolokviji/dsuni-k1-1920.pdf|2019/20]]
+- 1st colloquia 2009–2018 in one file (no solutions): [[Sources/discrete_structures/stariKolokviji/k1.pdf|k1]]
+- 1st colloquia 2004–2008 **with solutions**: [[Sources/discrete_structures/stariKolokviji/stari_kolokviji_1.pdf|stari kolokviji 1]]
+- This year's exercise sheets: [[Sources/discrete_structures/stariKolokviji/av01_dsuni_2627.pdf|av01]] … [[Sources/discrete_structures/stariKolokviji/av09_dsuni_2627.pdf|av09]] (av01–02 propositional logic, av03 complete sets, av04 arguments, av05 predicate logic, av06–07 sets, av08 relations, av09 partial orders and functions)
+- Solved problems (use these to check yourself): [[Sources/discrete_structures/dszbirka.pdf#page=9|zbirka DS]] (problems: propositional logic p. 9, predicate logic p. 15, sets p. 17, relations p. 21; solutions from [[Sources/discrete_structures/dszbirka.pdf#page=45|p. 45]])
+
+### Study plan — 1st colloquium
+
+Mock exams are kept unseen until the end: **2023/24** and **2025/26**.
+
+About 3 h a day. **Core** is the daily minimum, **Extra** only when there is time left. "K1 2022/23 #1" means 1st colloquium 2022/23, problem 1. For each day: first reread the notes and redo 1–2 problems you already solved at vaje (so you have a worked solution to follow), then do the past colloquium problems without looking.
+
+- [ ] Fri 12-04 — Connectives and complete sets
+	- Core: notes L1–L2; redo vaje 2–3 (laws, complete sets, preserving constants); K1 2022/23 #1, #2; K1 2021/22 #1, #2
+	- Extra: k1 2017 #2, k1 2018 #2; zbirka ch. 1 (complete sets)
+- [ ] Sat 12-05 — Valid arguments
+	- Core: notes L3; redo vaje 4 (PS, RA, counterexamples); K1 2019/20 #1; K1 2020/21 #1; K1 2022/23 #3
+	- Extra: k1 2016 #1, k1 2017 #1, k1 2018 #1; 2004 #1 (with solution); start the formula sheet (laws, inference rules, closed classes)
+- [ ] Sun 12-06 — Predicate logic and sets
+	- Core: notes L4–L6; redo vaje 5 and vaje 7 (set equations); K1 2019/20 #2; K1 2020/21 #2; K1 2022/23 #4; K1 2019/20 #3; K1 2021/22 #3
+	- Extra: K1 2020/21 #3; k1 2017 #3; k1 2014 #4; zbirka ch. 2–3
+- [ ] Mon 12-07 — Relations; **mock 1: 2023/24**
+	- Core: notes L6–L7; redo vaje 8 (properties, graph, equivalence classes); K1 2019/20 #4; K1 2020/21 #4; K1 2021/22 #4; evening: **2023/24**, 90 min, check with the notes and zbirka
+	- Extra: k1 2012 #4, k1 2016 #4; partial orders and functions (L8, av09) only if they are in scope
+- [ ] Tue 12-08 — **Mock 2: 2025/26** in the morning, 90 min
+	- Core: fix the mistakes from both mocks; redo one problem of each of the 5 types; finish the formula sheet (1 A4); sleep
+- [ ] Wed 12-09 — Colloquium
 
 ## Readings
 
