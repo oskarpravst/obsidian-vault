@@ -332,6 +332,7 @@ is a natural number and $N \ge 2$. By claim 3, $N$ is divisible by one of the pr
 ## Connections
 
 - Course: [[Discrete structures]]
+- Exercises: [[Sources/discrete_structures/photoNotes/vaje/vaje 9.pdf|vaje 9]]
 - Previous lecture: [[2026-11-23 - Partial Orders, Functions and Cardinality of Sets - 8]] — divisibility as a partial order, the principle of inclusion and exclusion, the floor of $\frac{n}{m}$
 - [[Greatest Common Divisor]], [[Least Common Multiple]], [[Euclidean Algorithm]], [[Coprime Integers]], [[Linear Diophantine Equation]], [[Prime Number]], [[Fundamental Theorem of Arithmetic]], [[Euclid's Theorem]], [[Twin Primes]]
 - [[Inclusion–Exclusion Principle]]: counting multiples with $A_m \cap A_n = A_{\operatorname{lcm}(m, n)}$ ([[2026-11-23 - Partial Orders, Functions and Cardinality of Sets - 8|lecture 8]])

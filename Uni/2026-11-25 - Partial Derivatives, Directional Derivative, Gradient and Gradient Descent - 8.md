@@ -250,6 +250,7 @@ Answer (*odgovor*): $y = (1 + 2\gamma)\,x + 4\gamma$.
 ## Connections
 
 - Course: [[Calculus]]
+- Exercises: [[Sources/calculus/photoNotes/vaje/vaje 8.pdf|vaje 8]]
 - Previous lecture: [[2026-11-18 - Functions of Several Variables, Derivatives and L'Hôpital's Rule - 7]] — functions of several variables, level curves, the derivative as a limit of the difference quotient, the chain rule in one variable and neural networks
 - [[2026-11-11 - Limits of Functions, Continuity and Zeros of Continuous Functions - 6]] — gradient descent in 1D, $a_{n+1} = a_n - \operatorname{sign} f'(a_n) \cdot \mu$
 - [[2026-11-17 - Electric Field, Gauss's Law and Capacitors - 7]] — Physics: the field from the potential with the gradient, field lines perpendicular to equipotential surfaces (like $\nabla f \perp$ level curves)
