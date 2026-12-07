@@ -499,6 +499,7 @@ krog [polmer = 7.0]
 ## Connections
 
 - Course: [[Programming 1]]
+- Exercises: [[2026-12-07 - Exercises for Abstract Classes, Type Casting and the Object Class - 9]]
 - Previous lecture: [[2026-11-26 - Overloading, Constructors and Inheritance - 8]] (inheritance, overriding, pointer type vs. object type, start of the shape hierarchy)
 - Related: [[Inheritance]], [[Method Overriding]], [[Pointer]], [[Reference Type]], [[String]]
 

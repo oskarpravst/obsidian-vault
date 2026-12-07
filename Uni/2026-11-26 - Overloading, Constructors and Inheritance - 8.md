@@ -449,6 +449,7 @@ Barbara
 ## Connections
 
 - Course: [[Programming 1]]
+- Exercises: [[2026-11-30 - Exercises for Overloading, Constructors and Inheritance - 8]]
 - Previous lecture: [[2026-11-19 - Object Methods, Static Attributes and Resizable Arrays - 7]] (`VektorInt`, `toString`, immutable objects)
 - Related: [[Reference Type]], [[Immutable Object]], [[Pointer]]
 

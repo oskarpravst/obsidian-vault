@@ -353,6 +353,7 @@ public class VektorInt {
 ## Connections
 
 - Course: [[Programming 1]]
+- Exercises: [[2026-11-23 - Exercises for Object Methods, Static Attributes and Resizable Arrays - 7]]
 - Previous lecture: [[2026-11-12 - Reference Types, 2D Arrays and Classes - 6]] (classes, access modifiers, constructor, `Cas`)
 - Related: [[Reference Type]], [[Static Method]], [[Getters and Setters]], [[String]], [[Amortized Analysis]]
 
