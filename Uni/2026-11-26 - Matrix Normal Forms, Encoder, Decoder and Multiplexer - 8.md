@@ -235,6 +235,11 @@ $$y = (\tilde{x} \mathbin{\&\equiv} D^T) \mathbin{\lor\&} \tilde{k}^T$$
 - [[2026-10-15 - Complete Normal Forms and Logic Functions - 2]]: PDNO and PKNO
 - [[2026-11-12 - Minimal Conjunctive Form, Incompletely Specified and Symmetric Functions - 6]]: the elevator display, an example of encoding
 - [[Minterm]], [[Maxterm]], [[Disjunctive Normal Form]], [[Conjunctive Normal Form]], [[Truth Table]], [[Encoder]], [[Decoder]], [[Multiplexer]]
+- Exercises: [[Sources/introduction_to_digital_circuits/vaje/vaja8/vaje 8.pdf|vaje 8]], circuit [[Sources/introduction_to_digital_circuits/vaje/vaja8/vaja8.circ|vaja8.circ]] (subcircuits `r` and `s`; `main` connects them to an S-R flip-flop with a clock)
+
+![[Digital Circuits 8 vaja8 r circuit.svg]]
+
+![[Digital Circuits 8 vaja8 s circuit.svg]]
 
 ## Sources
 

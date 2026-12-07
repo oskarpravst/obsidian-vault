@@ -83,11 +83,16 @@ About 3 h a day. **Core** is the daily minimum, **Extra** only when there is tim
 - [ ] Sun 12-06 — Predicate logic and sets
 	- Core: notes L4–L6; redo vaje 5 and vaje 7 (set equations); K1 2019/20 #2; K1 2022/23 #4; K1 2019/20 #3; K1 2021/22 #3
 	- Extra: K1 2020/21 #2, #3; k1 2017 #3; k1 2014 #4; zbirka ch. 2–3
-- [ ] Mon 12-07 — **Mock 1: 2023/24** in the morning (90 min, check with the notes and zbirka); afternoon relations, partial orders and functions
-	- Core: notes L6–L8; redo vaje 8 (properties, graph, equivalence classes) and today's vaje 9 (1: preorder → equivalence and partial order, 2: Hasse diagram of $\preceq$ on $B_3$, 3: is $\sigma_0$ injective/surjective); K1 2019/20 #4 (greatest element); K1 2020/21 #4
-	- Extra: K1 2021/22 #4; vaje 9 #4–5; zbirka ch. 4 (orders) and ch. 5 (functions); k1 2016 #4
-- [ ] Tue 12-08 — **Mock 2: 2025/26** in the morning, 90 min
-	- Core: fix the mistakes from both mocks; one more vaje 9 problem (Hasse diagram or injective/surjective) from memory; redo one problem of each type; finish the formula sheet (1 A4, add partial order and function definitions); sleep
+- [ ] Mon 12-07 — Evening 20:00–24:00 (rescheduled: Sunday's sets and predicate problems were not finished; the mock moves to Tuesday)
+	- 20:00–20:50 Sets: redo the system from the whiteboard ($(X \cup A) \cap B = (X \cap B) \cup A$, $A \cup X = B \cap X$) from memory, with the rule for which side may be split; K1 2019/20 #3; K1 2021/22 #3; always finish with a check (*preizkus*)
+	- 20:50–21:20 Predicate logic: K1 2022/23 #4 (equivalence with the laws, counterexample on $\mathbb{N}$)
+	- 21:20–21:30 Break
+	- 21:30–22:00 Notes L6–L8 (relations, equivalence relations, partial orders, functions): definitions and properties only
+	- 22:00–23:00 Relations: vaje 8 #3 (equivalence classes); vaje 9 #2 (Hasse diagram) and #3 (injective/surjective); K1 2019/20 #4; K1 2020/21 #4
+	- 23:00–23:45 Formula sheet (A4): laws, inference rules, closed classes, which side of an inclusion may be split, properties of relations
+	- 23:45 Stop, sleep
+- [ ] Tue 12-08 — **Mock 1: 2023/24** in the morning and **Mock 2: 2025/26** in the afternoon (90 min each, without looking at the papers beforehand)
+	- Core: in the evening fix the mistakes from both mocks; one more vaje 9 problem (Hasse diagram or injective/surjective) from memory; finish the formula sheet (add partial order and function definitions); sleep
 - [ ] Wed 12-09 — Colloquium
 
 ## Readings
