@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" font-family="Helvetica, Arial, sans-serif">
+<ellipse cx="150" cy="140" rx="110" ry="38" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="150" cy="140" r="3" stroke="#8c8c8c" stroke-width="1" fill="#8c8c8c"/>
+<line x1="150" y1="140" x2="242.07726602660537" y2="127.10918275627525" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="250,126 241.5,123.1 242.6,131.1" fill="#ef4444"/>
+<text x="190.0" y="128" fill="#ef4444" font-size="14" xml:space="preserve"><tspan font-size="14">r</tspan></text>
+<line x1="190.4" y1="114.7" x2="192.6" y2="114.7" stroke="#ef4444" stroke-width="1.1"/>
+<polygon points="194.6,114.7 190.6,112.3 190.6,117.1" fill="#ef4444"/>
+<circle cx="254" cy="124" r="6" stroke="#f59e0b" stroke-width="2" fill="#f59e0b"/>
+<text x="266" y="118" text-anchor="start" fill="#f59e0b" font-size="14">e⁻, m</text>
+<line x1="254" y1="124" x2="225.65685424949237" y2="95.65685424949238" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="220,90 222.8,98.5 228.5,92.8" fill="#10b981"/>
+<text x="208.0" y="84" fill="#10b981" font-size="14" xml:space="preserve"><tspan font-size="14">v</tspan></text>
+<line x1="208.6" y1="70.7" x2="212.9" y2="70.7" stroke="#10b981" stroke-width="1.1"/>
+<polygon points="214.9,70.7 210.9,68.3 210.9,73.1" fill="#10b981"/>
+<line x1="150" y1="140" x2="150.0" y2="48.0" stroke="#a855f7" stroke-width="2" stroke-linecap="round"/>
+<polygon points="150,40 146.0,48.0 154.0,48.0" fill="#a855f7"/>
+<text x="158.0" y="54" fill="#a855f7" font-size="15" xml:space="preserve"><tspan font-size="15">Γ</tspan></text>
+<line x1="158.7" y1="39.8" x2="164.2" y2="39.8" stroke="#a855f7" stroke-width="1.1"/>
+<polygon points="166.2,39.8 162.2,37.4 162.2,42.1" fill="#a855f7"/>
+<text x="116.0" y="54" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">n</tspan></text>
+<line x1="116.6" y1="40.7" x2="121.6" y2="40.7" stroke="#8c8c8c" stroke-width="1.1"/>
+<polygon points="123.6,40.7 119.6,38.3 119.6,43.1" fill="#8c8c8c"/>
+</svg>

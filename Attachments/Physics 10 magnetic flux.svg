@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="280" viewBox="0 0 470 280" font-family="Helvetica, Arial, sans-serif">
+<ellipse cx="120" cy="130" rx="70" ry="70" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="90" y1="40" x2="37.27976214466369" y2="217.33170914976756" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="35,225 41.1,218.5 33.4,216.2" fill="#8c8c8c"/>
+<line x1="130" y1="40" x2="77.27976214466369" y2="217.33170914976756" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="75,225 81.1,218.5 73.4,216.2" fill="#8c8c8c"/>
+<line x1="170" y1="40" x2="117.27976214466369" y2="217.33170914976756" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="115,225 121.1,218.5 113.4,216.2" fill="#8c8c8c"/>
+<line x1="210" y1="40" x2="157.2797621446637" y2="217.33170914976756" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="155,225 161.1,218.5 153.4,216.2" fill="#8c8c8c"/>
+<line x1="120" y1="130" x2="192.0" y2="130.0" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+<polygon points="200,130 192.0,126.0 192.0,134.0" fill="#10b981"/>
+<text x="204.0" y="135" fill="#10b981" font-size="15" xml:space="preserve"><tspan font-size="15">n</tspan></text>
+<line x1="204.7" y1="120.8" x2="210.2" y2="120.8" stroke="#10b981" stroke-width="1.1"/>
+<polygon points="212.2,120.8 208.2,118.3 208.2,123.2" fill="#10b981"/>
+<path d="M 131.4,168.3 A 40,40 0 0 0 160.0,130.0" stroke="#f59e0b" stroke-width="1.4" fill="none"/>
+<text x="150" y="170" text-anchor="start" fill="#f59e0b" font-size="14">φ</text>
+<text x="150.0" y="230" fill="#8c8c8c" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="150.7" y1="215.8" x2="156.2" y2="215.8" stroke="#8c8c8c" stroke-width="1.1"/>
+<polygon points="158.2,215.8 154.2,213.3 154.2,218.2" fill="#8c8c8c"/>
+<text x="80" y="90" text-anchor="start" fill="#3b82f6" font-size="14">S</text>
+<text x="48.1" y="265" fill="#f59e0b" font-size="14" xml:space="preserve"><tspan font-size="14">Φ</tspan><tspan font-size="10" dy="4">m</tspan><tspan font-size="14" dy="-4"> = S </tspan><tspan font-size="14">n</tspan><tspan font-size="14"> · </tspan><tspan font-size="14">B</tspan><tspan font-size="14"> = S B cos φ</tspan></text>
+<line x1="92.5" y1="251.7" x2="97.5" y2="251.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="99.5,251.7 95.5,249.3 95.5,254.1" fill="#f59e0b"/>
+<line x1="112.0" y1="251.7" x2="117.0" y2="251.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="119.0,251.7 115.0,249.3 115.0,254.1" fill="#f59e0b"/>
+<ellipse cx="380" cy="70" rx="40" ry="8" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="380" cy="90" rx="40" ry="8" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="380" cy="110" rx="40" ry="8" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="380" cy="130" rx="40" ry="8" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="380" cy="150" rx="40" ry="8" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="380" cy="170" rx="40" ry="8" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="360" y1="200" x2="360.0" y2="43.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="360,35 356.0,43.0 364.0,43.0" fill="#8c8c8c"/>
+<line x1="380" y1="200" x2="380.0" y2="43.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="380,35 376.0,43.0 384.0,43.0" fill="#8c8c8c"/>
+<line x1="400" y1="200" x2="400.0" y2="43.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="400,35 396.0,43.0 404.0,43.0" fill="#8c8c8c"/>
+<text x="410.0" y="40" fill="#8c8c8c" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="410.7" y1="25.8" x2="416.2" y2="25.8" stroke="#8c8c8c" stroke-width="1.1"/>
+<polygon points="418.2,25.8 414.2,23.4 414.2,28.1" fill="#8c8c8c"/>
+<text x="432" y="125" text-anchor="start" fill="#8c8c8c" font-size="14">N</text>
+<text x="344.5" y="265" fill="#f59e0b" font-size="14" xml:space="preserve"><tspan font-size="14">Φ</tspan><tspan font-size="10" dy="4">m</tspan><tspan font-size="14" dy="-4"> = N </tspan><tspan font-size="14">B</tspan><tspan font-size="14"> · </tspan><tspan font-size="14">S</tspan></text>
+<line x1="388.9" y1="251.7" x2="393.9" y2="251.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="395.9,251.7 391.9,249.3 391.9,254.1" fill="#f59e0b"/>
+<line x1="408.4" y1="251.7" x2="413.4" y2="251.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="415.4,251.7 411.4,249.3 411.4,254.1" fill="#f59e0b"/>
+</svg>

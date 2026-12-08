@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="315" viewBox="0 0 620 315" font-family="Helvetica, Arial, sans-serif">
+<polyline points="60,190 140,230 250,130 170,90 60,190" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="95" y="228" text-anchor="start" fill="#8c8c8c" font-size="14">b</text>
+<text x="205" y="195" text-anchor="start" fill="#8c8c8c" font-size="14">a</text>
+<line x1="90" y1="205" x2="112.84458247200067" y2="216.42229123600035" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="120,220 114.6,212.8 111.1,220.0" fill="#3b82f6"/>
+<text x="88" y="225" text-anchor="start" fill="#3b82f6" font-size="14">I</text>
+<line x1="215" y1="115" x2="201.7075489304051" y2="106.35990680476331" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="195,102 199.5,109.7 203.9,103.0" fill="#3b82f6"/>
+<line x1="105" y1="140" x2="76.94594513699568" y2="123.96911150685467" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="70,120 75.0,127.4 78.9,120.5" fill="#f59e0b"/>
+<text x="40.0" y="115" fill="#f59e0b" font-size="13" xml:space="preserve"><tspan font-size="13">−</tspan><tspan font-size="13">F</tspan><tspan font-size="9" dy="4">m</tspan></text>
+<line x1="48.2" y1="102.7" x2="53.4" y2="102.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="55.4,102.7 51.4,100.2 51.4,105.1" fill="#f59e0b"/>
+<line x1="210" y1="180" x2="238.05405486300432" y2="196.03088849314534" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="245,200 240.0,192.6 236.1,199.5" fill="#f59e0b"/>
+<text x="240.0" y="218" fill="#f59e0b" font-size="13" xml:space="preserve"><tspan font-size="13">F</tspan><tspan font-size="9" dy="4">m</tspan></text>
+<line x1="240.6" y1="205.7" x2="245.8" y2="205.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="247.8,205.7 243.8,203.2 243.8,208.1" fill="#f59e0b"/>
+<line x1="100" y1="210" x2="96.13137084989847" y2="237.08040405071065" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="95,245 100.1,237.6 92.2,236.5" fill="#a855f7"/>
+<text x="70.0" y="262" fill="#a855f7" font-size="13" xml:space="preserve"><tspan font-size="13">−</tspan><tspan font-size="13">F</tspan><tspan font-size="13">'</tspan><tspan font-size="9" dy="4">m</tspan></text>
+<line x1="78.2" y1="249.7" x2="83.4" y2="249.7" stroke="#a855f7" stroke-width="1.1"/>
+<polygon points="85.4,249.7 81.4,247.2 81.4,252.1" fill="#a855f7"/>
+<line x1="210" y1="110" x2="213.86862915010153" y2="82.91959594928933" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="215,75 209.9,82.4 217.8,83.5" fill="#a855f7"/>
+<text x="220.0" y="75" fill="#a855f7" font-size="13" xml:space="preserve"><tspan font-size="13">F</tspan><tspan font-size="13">'</tspan><tspan font-size="9" dy="4">m</tspan></text>
+<line x1="220.6" y1="62.6" x2="225.8" y2="62.6" stroke="#a855f7" stroke-width="1.1"/>
+<polygon points="227.8,62.6 223.8,60.2 223.8,65.0" fill="#a855f7"/>
+<line x1="30" y1="240" x2="30.0" y2="78.0" stroke="#8c8c8c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="30,70 26.0,78.0 34.0,78.0" fill="#8c8c8c"/>
+<text x="8.0" y="62" fill="#8c8c8c" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="8.7" y1="47.8" x2="14.2" y2="47.8" stroke="#8c8c8c" stroke-width="1.1"/>
+<polygon points="16.2,47.8 12.2,45.4 12.2,50.1" fill="#8c8c8c"/>
+<text x="40" y="60" text-anchor="start" fill="#8c8c8c" font-size="12">homogeneous</text>
+<line x1="155" y1="70" x2="155" y2="250" stroke="#8c8c8c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="160" y="262" text-anchor="start" fill="#8c8c8c" font-size="12">axis</text>
+<text x="150" y="285" text-anchor="middle" fill="#8c8c8c" font-size="12">forces on sides b stretch the loop,</text>
+<text x="150" y="300" text-anchor="middle" fill="#8c8c8c" font-size="12">forces on sides a rotate it</text>
+<line x1="380" y1="260" x2="380.0" y2="68.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="380,60 376.0,68.0 384.0,68.0" fill="#8c8c8c"/>
+<line x1="430" y1="260" x2="430.0" y2="68.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="430,60 426.0,68.0 434.0,68.0" fill="#8c8c8c"/>
+<line x1="510" y1="260" x2="510.0" y2="68.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="510,60 506.0,68.0 514.0,68.0" fill="#8c8c8c"/>
+<line x1="560" y1="260" x2="560.0" y2="68.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="560,60 556.0,68.0 564.0,68.0" fill="#8c8c8c"/>
+<text x="565.0" y="70" fill="#8c8c8c" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="565.7" y1="55.8" x2="571.2" y2="55.8" stroke="#8c8c8c" stroke-width="1.1"/>
+<polygon points="573.2,55.8 569.2,53.4 569.2,58.1" fill="#8c8c8c"/>
+<line x1="397.495377037068" y1="193.80946093925596" x2="542.504622962932" y2="126.19053906074404" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="542.504622962932" cy="126.19053906074404" r="9" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="537.104622962932" y1="120.79053906074404" x2="547.904622962932" y2="131.59053906074405" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="537.104622962932" y1="131.59053906074405" x2="547.904622962932" y2="120.79053906074404" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="397.495377037068" cy="193.80946093925596" r="9" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="397.495377037068" cy="193.80946093925596" r="2.2" stroke="#3b82f6" stroke-width="1" fill="#3b82f6"/>
+<line x1="470" y1="160" x2="527.0973905833089" y2="133.3750495103359" stroke="#ef4444" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="534.3478528796021,129.99410341641033 525.4,129.7 528.8,137.0" fill="#ef4444"/>
+<text x="500.0" y="135" fill="#ef4444" font-size="14" xml:space="preserve"><tspan font-size="14">r</tspan></text>
+<line x1="500.4" y1="121.7" x2="502.6" y2="121.7" stroke="#ef4444" stroke-width="1.1"/>
+<polygon points="504.6,121.7 500.6,119.3 500.6,124.1" fill="#ef4444"/>
+<line x1="552.504622962932" y1="126.19053906074404" x2="599.504622962932" y2="126.19053906074404" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="607.504622962932,126.19053906074404 599.5,122.2 599.5,130.2" fill="#f59e0b"/>
+<text x="582.5" y="116.19053906074404" fill="#f59e0b" font-size="14" xml:space="preserve"><tspan font-size="14">F</tspan><tspan font-size="10" dy="4">m</tspan></text>
+<line x1="583.2" y1="102.9" x2="588.9" y2="102.9" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="590.9,102.9 586.9,100.5 586.9,105.3" fill="#f59e0b"/>
+<line x1="387.495377037068" y1="193.80946093925596" x2="340.495377037068" y2="193.80946093925596" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="332.495377037068,193.80946093925596 340.5,197.8 340.5,189.8" fill="#f59e0b"/>
+<text x="327.5" y="183.80946093925596" fill="#f59e0b" font-size="14" xml:space="preserve"><tspan font-size="14">−</tspan><tspan font-size="14">F</tspan><tspan font-size="10" dy="4">m</tspan></text>
+<line x1="336.4" y1="170.5" x2="342.1" y2="170.5" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="344.1,170.5 340.1,168.1 340.1,172.9" fill="#f59e0b"/>
+<line x1="470" y1="160" x2="445.91075908078017" y2="108.34045613891095" stroke="#10b981" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="442.52981298685455,101.08999384261776 442.3,110.0 449.5,106.6" fill="#10b981"/>
+<text x="424.5" y="97.08999384261776" fill="#10b981" font-size="14" xml:space="preserve"><tspan font-size="14">n</tspan></text>
+<line x1="425.2" y1="83.8" x2="430.2" y2="83.8" stroke="#10b981" stroke-width="1.1"/>
+<polygon points="432.2,83.8 428.2,81.4 428.2,86.2" fill="#10b981"/>
+<path d="M 470.0,122.0 A 38,38 0 0 0 453.9,125.6" stroke="#f59e0b" stroke-width="1.4" fill="none"/>
+<text x="458" y="118" text-anchor="start" fill="#f59e0b" font-size="14">φ</text>
+<circle cx="470" cy="160" r="3" stroke="#8c8c8c" stroke-width="1" fill="#8c8c8c"/>
+<text x="476" y="178" text-anchor="start" fill="#8c8c8c" font-size="12">axis</text>
+<text x="470" y="290" text-anchor="middle" fill="#8c8c8c" font-size="12">side view</text>
+</svg>
