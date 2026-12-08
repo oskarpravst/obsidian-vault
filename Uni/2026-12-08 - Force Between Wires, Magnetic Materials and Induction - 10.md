@@ -151,7 +151,7 @@ In the notebook the dipoles $\vec{p}_m$ turn along the field lines of $\vec{B}$ 
 
 $\mu \gg 1$: steel, iron, cobalt (*jeklo, železo, kobalt*). When the dipoles get ordered, the system corrects itself and they stay ordered for longer (*ko se dipoli uredijo, se sistem samokorigira, urejene ostanejo dlje*).
 
-**Domains** (*domene*): regions with their own orientation of $\vec{p}_m$. In a disordered system, together $\mu \approx 0$ (*skupaj $\mu \approx 0$, če je neurejeno*). In an external field $\vec{B}$ they align, and they stay ordered for a long time: this is how we get a **permanent magnet** (*dolgo časa bo urejeno — tako dobimo trajni magnet*).
+**Domains** (*domene*): regions with their own orientation of $\vec{p}_m$. In a disordered system the moments cancel, so together $\sum\vec{p}_m \approx 0$ (*skupaj $\approx 0$, če je neurejeno*). In an external field $\vec{B}$ they align, and they stay ordered for a long time: this is how we get a **permanent magnet** (*dolgo časa bo urejeno — tako dobimo trajni magnet*).
 
 ![[Physics 10 magnetic domains.svg]]
 
@@ -162,16 +162,16 @@ The notebook also sketches a graph of the induced magnetisation (*induciran magn
 ![[Physics 10 hysteresis loop.svg]]
 
 - **Saturated** magnetic field (*saturirano mag. polje*, saturation — *zasičenje*, the maximal response — *max odziv*).
-- We demagnetise the magnet like this (*magnet razmagnetimo tako*): the **remanent magnetic density** (*remanentna mag. gostota*) $\vec{B}_r = 0$.
-- **Coercive field strength** (*koercitivna jakost*) $H_c$: the field we use to force it (*prisilimo*).
+- **Remanent magnetic density** (*remanentna mag. gostota*) $B_r$: the density that remains when the field strength is switched off ($H = 0$). Because of it the magnet stays magnetised.
+- **Coercive field strength** (*koercitivna jakost*) $H_c$: the opposite field strength with which we force (*prisilimo*) the density down to $B = 0$. This is how we demagnetise the magnet (*magnet razmagnetimo tako*).
 
-The labels $B_r$ and $H_c$ in the sketch are placed as in the script (Fig. 15.1): $B_r$ is the density at $H = 0$, $H_c$ the field strength at which $B = 0$.
+(Script, p. 162, Fig. 15.1.)
 
 Over time magnets demagnetise (*s časoma se magneti razmagnetijo*).
 
 **Superconductors** (*superprevodniki*):
 
-- do not conduct current (*ne prevajajo toka*),
+- conduct current without resistance,
 - push out the whole magnetic field (*izrinejo vso mag. polje*), the Meissner effect (*Meissnerjev efekt*).
 
 ### Induction of electric voltage (*indukcija el. napetosti*)
@@ -247,7 +247,6 @@ $U_i$ creates the currents (*ustvarja $U_i$ in tokovi*). What happens to $\Phi_m
 
 - [ ] How exactly does the external field create currents in a diamagnet that weaken the field inside it?
 - [ ] What does the graph of the induced magnetisation and the permeability in the notebook show (what is on the axes)?
-- [ ] Why does the remanent density $B_r$ make a ferromagnet a permanent magnet, and how much field $H_c$ is needed to demagnetise it?
 - [ ] How do we get the direction of the induced current in the sliding-bar example directly from $U_i = -\frac{d\Phi_m}{dt}$, without the force on the bar?
 
 ## Connections
