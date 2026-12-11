@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" font-family="Helvetica, Arial, sans-serif">
+<g transform="translate(170,0)">
+<circle cx="110" cy="80" r="30" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="110" y="85" text-anchor="middle" fill="#3b82f6" font-size="15">PA</text>
+<circle cx="330" cy="80" r="30" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="330" y="85" text-anchor="middle" fill="#3b82f6" font-size="15">K</text>
+<circle cx="250" cy="210" r="30" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="250" y="215" text-anchor="middle" fill="#3b82f6" font-size="15">LAB</text>
+<path d="M 138.2,69.7 Q 220.0,40.0 300.9,69.4" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="300.9,69.4 293.9,62.1 290.9,70.6" fill="#8c8c8c"/>
+<text x="219.76505164412788" y="45.788418287927755" text-anchor="middle" fill="#8c8c8c" font-size="15">end of class (konec ure)</text>
+<path d="M 301.8,90.3 Q 220.0,120.0 139.1,90.6" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="139.1,90.6 146.1,97.9 149.1,89.4" fill="#8c8c8c"/>
+<text x="220.23494835587212" y="124.21158171207225" text-anchor="middle" fill="#8c8c8c" font-size="15"></text>
+<path d="M 319.5,108.1 Q 302.8,152.9 271.0,187.2" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="271.0,187.2 280.4,183.7 273.8,177.6" fill="#8c8c8c"/>
+<text x="310.9438788350956" y="162.60050606632373" text-anchor="middle" fill="#8c8c8c" font-size="15"></text>
+<path d="M 83.0,93.0 C 47.8,137.9 47.8,22.1 82.1,66.5" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="82.1,66.5 80.2,56.6 73.0,62.1" fill="#8c8c8c"/>
+<text x="14.0" y="85.00000000000001" text-anchor="end" fill="#8c8c8c" font-size="13">stay in the same state</text>
+<text x="52" y="100" text-anchor="end" fill="#8c8c8c" font-size="12">(ostanem v istem stanju)</text>
+</g>
+</svg>

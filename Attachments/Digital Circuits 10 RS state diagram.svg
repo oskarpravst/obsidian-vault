@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="270" viewBox="0 0 560 270" font-family="Helvetica, Arial, sans-serif">
+<circle cx="130" cy="190" r="30" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="130" y="195" text-anchor="middle" fill="#3b82f6" font-size="15">q = 0</text>
+<circle cx="390" cy="190" r="30" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="390" y="195" text-anchor="middle" fill="#3b82f6" font-size="15">q = 1</text>
+<path d="M 159.0,197.8 Q 260.0,225.0 360.1,198.1" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="360.1,198.1 350.2,196.1 352.5,204.7" fill="#8c8c8c"/>
+<text x="259.7585960603698" y="230.46459547008004" text-anchor="middle" fill="#8c8c8c" font-size="15">r = 0, s = 1</text>
+<path d="M 361.0,182.2 Q 260.0,155.0 159.9,181.9" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="159.9,181.9 169.8,183.9 167.5,175.3" fill="#8c8c8c"/>
+<text x="260.2414039396302" y="159.53540452991996" text-anchor="middle" fill="#8c8c8c" font-size="15">r = 1, s = 0</text>
+<path d="M 117.0,163.0 C 72.1,127.8 187.9,127.8 143.5,162.1" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="143.5,162.1 153.4,160.2 147.9,153.0" fill="#8c8c8c"/>
+<text x="130.0" y="123.0" text-anchor="middle" fill="#8c8c8c" font-size="14">r = 1, s = 0</text>
+<text x="130" y="90" text-anchor="middle" fill="#8c8c8c" font-size="14">r = 0, s = 0</text>
+<path d="M 377.0,163.0 C 332.1,127.8 447.9,127.8 403.5,162.1" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="403.5,162.1 413.4,160.2 407.9,153.0" fill="#8c8c8c"/>
+<text x="390.0" y="123.0" text-anchor="middle" fill="#8c8c8c" font-size="14">r = 0, s = 1</text>
+<text x="390" y="90" text-anchor="middle" fill="#8c8c8c" font-size="14">r = 0, s = 0</text>
+<text x="438" y="109" text-anchor="start" fill="#f59e0b" font-size="14">= r̄s̄ ∨ r̄s</text>
+</svg>

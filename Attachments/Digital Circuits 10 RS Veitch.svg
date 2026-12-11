@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="180" viewBox="0 0 260 180" font-family="Helvetica, Arial, sans-serif">
+<line x1="60" y1="50" x2="236" y2="50" stroke="#8c8c8c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="60" y1="94" x2="236" y2="94" stroke="#8c8c8c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="60" y1="138" x2="236" y2="138" stroke="#8c8c8c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="60" y1="50" x2="60" y2="138" stroke="#8c8c8c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="104" y1="50" x2="104" y2="138" stroke="#8c8c8c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="148" y1="50" x2="148" y2="138" stroke="#8c8c8c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="192" y1="50" x2="192" y2="138" stroke="#8c8c8c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="236" y1="50" x2="236" y2="138" stroke="#8c8c8c" stroke-width="1.2" stroke-linecap="round"/>
+<text x="82.0" y="77" text-anchor="middle" fill="#8c8c8c" font-size="15">X</text>
+<text x="126.0" y="77" text-anchor="middle" fill="#8c8c8c" font-size="15">X</text>
+<text x="170.0" y="77" text-anchor="middle" fill="#f59e0b" font-size="15">1</text>
+<text x="214.0" y="77" text-anchor="middle" fill="#f59e0b" font-size="15">1</text>
+<text x="170.0" y="121" text-anchor="middle" fill="#f59e0b" font-size="15">1</text>
+<line x1="60" y1="38" x2="148" y2="38" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="104" y="32" text-anchor="middle" fill="#8c8c8c" font-size="15">r</text>
+<line x1="104" y1="150" x2="192" y2="150" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="148" y="168" text-anchor="middle" fill="#8c8c8c" font-size="15">q</text>
+<line x1="48" y1="50" x2="48" y2="94" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="40" y="77.0" text-anchor="end" fill="#8c8c8c" font-size="15">s</text>
+<text x="62" y="20" text-anchor="start" fill="#8c8c8c" font-size="15">D¹q</text>
+</svg>

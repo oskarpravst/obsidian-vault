@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="160" viewBox="0 0 390 160" font-family="Helvetica, Arial, sans-serif">
+<path d="M 90,60 L 115.0,60 A 25.0,25.0 0 0 1 115.0,110 L 90,110 Z" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<path d="M 200,20 Q 239.6,20 266.0,50.0 Q 239.6,80 200,80 Q 215.0,50.0 200,20 Z" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<line x1="50" y1="72" x2="90" y2="72" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="41" y="77" text-anchor="end" fill="#8c8c8c" font-size="15">r̄</text>
+<polyline points="90,98 60,98 60,140 320,140 320,50" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<polyline points="140,85.0 190.625,85 190.625,65 205.625,65" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="150" y1="35" x2="205.625" y2="35" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="144" y="40" text-anchor="end" fill="#8c8c8c" font-size="15">s</text>
+<line x1="266.0" y1="50.0" x2="360" y2="50" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="366" y="55" text-anchor="start" fill="#f59e0b" font-size="15">q</text>
+<circle cx="320" cy="50" r="2.5" stroke="#8c8c8c" stroke-width="1" fill="#8c8c8c"/>
+</svg>

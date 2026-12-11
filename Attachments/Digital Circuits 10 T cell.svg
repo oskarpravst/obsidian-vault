@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="190" viewBox="0 0 500 190" font-family="Helvetica, Arial, sans-serif">
+<rect x="30" y="30" width="80" height="80" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="70.0" y="75.0" text-anchor="middle" fill="#3b82f6" font-size="15">T</text>
+<text x="37" y="60" text-anchor="start" fill="#8c8c8c" font-size="14">t</text>
+<text x="103" y="55" text-anchor="end" fill="#8c8c8c" font-size="14">q</text>
+<text x="103" y="95" text-anchor="end" fill="#8c8c8c" font-size="14">q̄</text>
+<line x1="5" y1="55" x2="30" y2="55" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="110" y1="50" x2="135" y2="50" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="110" y1="90" x2="135" y2="90" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="230" cy="110" r="30" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="230" y="115" text-anchor="middle" fill="#3b82f6" font-size="15">q = 0</text>
+<circle cx="430" cy="110" r="30" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="430" y="115" text-anchor="middle" fill="#3b82f6" font-size="15">q = 1</text>
+<path d="M 258.3,119.9 Q 330.0,145.0 400.7,120.2" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="400.7,120.2 390.8,119.0 393.7,127.5" fill="#8c8c8c"/>
+<text x="329.7640354109085" y="151.53784397710362" text-anchor="middle" fill="#8c8c8c" font-size="15">t</text>
+<path d="M 401.7,100.1 Q 330.0,75.0 259.3,99.8" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="259.3,99.8 269.2,101.0 266.3,92.5" fill="#8c8c8c"/>
+<text x="330.2359645890915" y="78.46215602289638" text-anchor="middle" fill="#8c8c8c" font-size="15">t</text>
+<path d="M 217.0,83.0 C 172.1,47.8 287.9,47.8 243.5,82.1" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="243.5,82.1 253.4,80.2 247.9,73.0" fill="#8c8c8c"/>
+<text x="230.0" y="43.0" text-anchor="middle" fill="#8c8c8c" font-size="15">t̄</text>
+<path d="M 417.0,83.0 C 372.1,47.8 487.9,47.8 443.5,82.1" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<polygon points="443.5,82.1 453.4,80.2 447.9,73.0" fill="#8c8c8c"/>
+<text x="430.0" y="43.0" text-anchor="middle" fill="#8c8c8c" font-size="15">t̄</text>
+</svg>

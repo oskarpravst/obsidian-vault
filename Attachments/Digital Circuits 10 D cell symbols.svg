@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="285" viewBox="0 0 230 285" font-family="Helvetica, Arial, sans-serif">
+<rect x="130" y="10" width="80" height="80" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="170.0" y="55.0" text-anchor="middle" fill="#3b82f6" font-size="15">D</text>
+<text x="137" y="35" text-anchor="start" fill="#8c8c8c" font-size="14">d</text>
+<text x="137" y="75" text-anchor="start" fill="#8c8c8c" font-size="14">u</text>
+<text x="203" y="35" text-anchor="end" fill="#8c8c8c" font-size="14">q</text>
+<text x="203" y="75" text-anchor="end" fill="#8c8c8c" font-size="14">q̄</text>
+<line x1="100" y1="30" x2="130" y2="30" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100" y1="70" x2="130" y2="70" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="130" y="120" width="80" height="60" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="170.0" y="155.0" text-anchor="middle" fill="#3b82f6" font-size="15">D</text>
+<text x="137" y="143" text-anchor="start" fill="#8c8c8c" font-size="14">d</text>
+<polyline points="130,155 141,162 130,169" stroke="#3b82f6" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="100" y1="138" x2="130" y2="138" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100" y1="162" x2="130" y2="162" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polyline points="20,175 50,175 50,135 80,135" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<line x1="50" y1="170" x2="50.0" y2="151.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="50,143 46.0,151.0 54.0,151.0" fill="#f59e0b"/>
+<rect x="130" y="210" width="80" height="60" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="170.0" y="245.0" text-anchor="middle" fill="#3b82f6" font-size="15"></text>
+<text x="137" y="233" text-anchor="start" fill="#8c8c8c" font-size="14">d</text>
+<polyline points="130,245 141,252 130,259" stroke="#3b82f6" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="125" cy="252" r="5" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="100" y1="228" x2="130" y2="228" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="100" y1="252" x2="120" y2="252" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polyline points="20,225 50,225 50,265 80,265" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<line x1="50" y1="230" x2="50.0" y2="249.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="50,257 54.0,249.0 46.0,249.0" fill="#f59e0b"/>
+</svg>

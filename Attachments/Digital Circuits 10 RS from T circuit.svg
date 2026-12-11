@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="215" viewBox="0 0 420 215" font-family="Helvetica, Arial, sans-serif">
+<path d="M 110,40 L 132.0,40 A 22.0,22.0 0 0 1 132.0,84 L 110,84 Z" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<path d="M 110,130 L 132.0,130 A 22.0,22.0 0 0 1 132.0,174 L 110,174 Z" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<path d="M 200,80 Q 239.6,80 266.0,110.0 Q 239.6,140 200,140 Q 215.0,110.0 200,80 Z" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="300" y="60" width="70" height="100" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="335.0" y="115.0" text-anchor="middle" fill="#3b82f6" font-size="15">T</text>
+<text x="307" y="115" text-anchor="start" fill="#8c8c8c" font-size="14">t</text>
+<text x="363" y="85" text-anchor="end" fill="#8c8c8c" font-size="14">q</text>
+<text x="363" y="145" text-anchor="end" fill="#8c8c8c" font-size="14">q̄</text>
+<polyline points="154,62.0 193.625,62 193.625,95 205.625,95" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<polyline points="154,152.0 193.625,152 193.625,125 205.625,125" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="266.0" y1="110.0" x2="300" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="40" y1="75" x2="110" y2="75" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="34" y="80" text-anchor="end" fill="#8c8c8c" font-size="15">r</text>
+<line x1="40" y1="144" x2="110" y2="144" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="34" y="149" text-anchor="end" fill="#8c8c8c" font-size="15">s</text>
+<polyline points="370,80 395,80 395,20 90,20 90,51 110,51" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<polyline points="370,140 395,140 395,200 90,200 90,163 110,163" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<text x="160" y="14" text-anchor="middle" fill="#8c8c8c" font-size="13">dec.</text>
+<text x="335" y="14" text-anchor="middle" fill="#8c8c8c" font-size="13">pom</text>
+</svg>
