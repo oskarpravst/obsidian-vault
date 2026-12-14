@@ -192,6 +192,7 @@ $f''(x) = 0$ alone is not enough. For $x^4$ and $-x^{12}$ the second derivative 
 - [[2026-11-11 - Limits of Functions, Continuity and Zeros of Continuous Functions - 6]]: a continuous function on $[a, b]$ attains its minimum and maximum
 - [[2026-10-14 - Polar Form of Complex Numbers - 2]]: [[Euler's Formula|Euler's formula]] $e^{i\varphi} = \cos\varphi + i \sin\varphi$, here derived from the series
 - [[Derivative]], [[Taylor Series]], [[Power Series]], [[Euler's Formula]], [[Local Extremum]], [[Stationary Point]], [[Convex Function]], [[Inflection Point]]
+- Exercises: [[Sources/calculus/photoNotes/vaje/vaje 9.pdf|vaje 9]]
 
 ## Sources
 

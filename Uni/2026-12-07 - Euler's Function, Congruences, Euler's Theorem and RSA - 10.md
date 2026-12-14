@@ -330,6 +330,7 @@ The notebook also has:
 - [[Equivalence Relation]]: congruence modulo $m$ ([[2026-11-16 - Graph of a Relation, Operations, Closures and Equivalence Relations - 7|lecture 7]])
 - [[Pigeonhole Principle]]: an injective $\Phi : J \to J$ is surjective (proof of Euler's theorem)
 - [[Mathematical Induction]]: $a^{\ell(p-1)+1} \equiv a \pmod p$
+- Exercises: [[Sources/discrete_structures/photoNotes/vaje/vaje 10.pdf|vaje 10]]
 
 ## Sources
 

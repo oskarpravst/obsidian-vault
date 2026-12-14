@@ -314,6 +314,7 @@ $$'x = (\bar{x})' \qquad x' = {}'(\bar{x})$$
 - Previous lecture: [[2026-11-26 - Matrix Normal Forms, Encoder, Decoder and Multiplexer - 8]] (PDNO in matrix form, encoder, decoder, multiplexer)
 - [[2026-10-22 - Veitch Diagrams, Shannon Expansion and Decomposition - 3]]: separating a function by variables, the basis of the function residues
 - [[Multiplexer]], [[Decoder]], [[Encoder]], [[Demultiplexer]], [[Minterm]], [[Disjunctive Normal Form]], [[Truth Table]], [[Shannon Expansion]]
+- Exercises: [[Sources/introduction_to_digital_circuits/vaje/vaja9/vaje9.pdf|vaje 9]]
 
 ## Sources
 
