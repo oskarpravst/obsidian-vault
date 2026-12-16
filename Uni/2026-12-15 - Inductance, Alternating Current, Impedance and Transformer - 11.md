@@ -101,7 +101,7 @@ Say the magnet rotates uniformly (*recimo: magnet se vrti enakomerno*), $\varphi
 
 $$\Phi_m = N S_1 B\cos(\omega t)$$
 
-$$U_i = \dot{\Phi}_m = N S_1 B\omega\,(-\sin(\omega t))$$
+$$U_i = -\dot{\Phi}_m = -N S_1 B\omega\,(-\sin(\omega t)) = N S_1 B\omega\sin(\omega t)$$
 
 $$U_i = U_0\sin(\omega t)$$
 
@@ -129,7 +129,7 @@ The currents almost cancel (*tokovi skoraj odštejejo*) → a thinner wire is en
 
 The process can be reversed (*proces lahko obrnemo*) → **electric motor** (*elektromotor*): electrical work → mechanical work (*el. delo → mehansko*).
 
-EU: $\nu = \frac{\omega}{2\pi} = 60\ \mathrm{s^{-1}}$ (as written in the notebook).
+EU: $\nu = \frac{\omega}{2\pi} = 50\ \mathrm{s^{-1}}$.
 
 ### Power in alternating current (*poraba moči pri izmeničnem toku*)
 
@@ -141,15 +141,15 @@ The voltage and current are not necessarily in phase (*nista nujno v fazi*): the
 
 $$P = U(t)I(t) = U_0I_0\sin(\omega t)\sin(\omega t + \delta) = U_0I_0\sin(\omega t)\left[\sin(\omega t)\cos\delta + \cos(\omega t)\sin\delta\right]$$
 
-$$P = U_0I_0\sin^2(\omega t)\cos\delta + \frac{1}{2}U_0I_0\sin(2\omega t) + \delta$$
+$$P = U_0I_0\sin^2(\omega t)\cos\delta + \frac{1}{2}U_0I_0\sin(2\omega t)\sin\delta$$
 
-(the last term as written in the notebook). **Average power** (*povprečna moč*):
+**Average power** (*povprečna moč*):
 
 $$\bar{P} = U_0I_0\frac{1}{2}\cos\delta + 0$$
 
 $$\boxed{\bar{P} = \frac{1}{2}U_0I_0\cos\delta}$$
 
-EU standard: $\nu = \frac{\omega}{2\pi} = 60\ \mathrm{s^{-1}}$ (as written in the notebook).
+EU standard: $\nu = \frac{\omega}{2\pi} = 50\ \mathrm{s^{-1}}$ (60 Hz in the USA).
 
 Power used on a resistor $R$ (*moč, poraba na uporu $R$*), with Ohm's law (*Ohmov zakon*):
 
