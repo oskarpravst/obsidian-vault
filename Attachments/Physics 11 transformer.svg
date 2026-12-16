@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="260" viewBox="0 0 520 260" font-family="Helvetica, Arial, sans-serif">
+<rect x="150" y="60" width="160" height="160" stroke="#8c8c8c" stroke-width="2" fill="none"/>
+<rect x="180" y="90" width="100" height="100" stroke="#8c8c8c" stroke-width="2" fill="none"/>
+<ellipse cx="165" cy="100" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="165" cy="112" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="165" cy="124" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="165" cy="136" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="165" cy="148" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="165" cy="160" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="165" cy="172" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="295" cy="100" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="295" cy="112" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="295" cy="124" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="295" cy="136" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="295" cy="148" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="295" cy="160" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="295" cy="172" rx="24" ry="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="141" y1="100" x2="78.0" y2="100.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="70,100 78.0,104.0 78.0,96.0" fill="#8c8c8c"/>
+<line x1="141" y1="180" x2="70" y2="180" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="110" y1="180" x2="98.0" y2="180.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="90,180 98.0,184.0 98.0,176.0" fill="#8c8c8c"/>
+<line x1="319" y1="100" x2="390" y2="100" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="319" y1="180" x2="390" y2="180" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="20" y="50" text-anchor="start" fill="#8c8c8c" font-size="15">primary (primarna)</text>
+<text x="20.0" y="130" fill="#8c8c8c" font-size="15" xml:space="preserve"><tspan font-size="15">U</tspan><tspan font-size="11" dy="4">1</tspan><tspan font-size="15" dy="-4">, I</tspan><tspan font-size="11" dy="4">1</tspan></text>
+
+<text x="110.0" y="148" fill="#3b82f6" font-size="15" xml:space="preserve"><tspan font-size="15">N</tspan><tspan font-size="11" dy="4">1</tspan></text>
+
+<text x="330.0" y="148" fill="#3b82f6" font-size="15" xml:space="preserve"><tspan font-size="15">N</tspan><tspan font-size="11" dy="4">2</tspan></text>
+
+<text x="350.0" y="130" fill="#8c8c8c" font-size="15" xml:space="preserve"><tspan font-size="15">U</tspan><tspan font-size="11" dy="4">2</tspan><tspan font-size="15" dy="-4">, I</tspan><tspan font-size="11" dy="4">2</tspan></text>
+
+<text x="290" y="248" text-anchor="middle" fill="#8c8c8c" font-size="15">secondary (sekundarna)</text>
+<line x1="200" y1="75" x2="252.0" y2="75.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="260,75 252.0,71.0 252.0,79.0" fill="#f59e0b"/>
+<text x="222.0" y="52" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="222.7" y1="37.8" x2="228.2" y2="37.8" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="230.2,37.8 226.2,35.4 226.2,40.1" fill="#f59e0b"/>
+<line x1="340" y1="30" x2="312.1754418849364" y2="52.91434197711121" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="306,58 314.7,56.0 309.6,49.8" fill="#8c8c8c"/>
+<text x="344" y="32" text-anchor="start" fill="#8c8c8c" font-size="13">iron core (železno jedro)</text>
+</svg>

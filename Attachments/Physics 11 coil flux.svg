@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="205" viewBox="0 0 420 205" font-family="Helvetica, Arial, sans-serif">
+<ellipse cx="130" cy="70" rx="32" ry="7" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="130" cy="86" rx="32" ry="7" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="130" cy="102" rx="32" ry="7" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="130" cy="118" rx="32" ry="7" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="130" cy="134" rx="32" ry="7" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="130" cy="150" rx="32" ry="7" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="130" cy="166" rx="32" ry="7" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="120" y1="195" x2="120" y2="48" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="130" y1="195" x2="130" y2="48" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="140" y1="195" x2="140" y2="48" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="130" y1="58" x2="130.0" y2="30.0" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="130,22 126.0,30.0 134.0,30.0" fill="#f59e0b"/>
+<text x="101.7" y="30" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">n</tspan></text>
+<line x1="102.3" y1="15.8" x2="107.8" y2="15.8" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="109.8,15.8 105.8,13.3 105.8,18.1" fill="#f59e0b"/>
+<line x1="144" y1="58" x2="144.0" y2="34.0" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="144,26 140.0,34.0 148.0,34.0" fill="#3b82f6"/>
+<text x="152.0" y="34" fill="#3b82f6" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="152.7" y1="19.8" x2="158.2" y2="19.8" stroke="#3b82f6" stroke-width="1.1"/>
+<polygon points="160.2,19.8 156.2,17.4 156.2,22.1" fill="#3b82f6"/>
+<line x1="30" y1="70" x2="86.0" y2="70.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="94,70 86.0,66.0 86.0,74.0" fill="#8c8c8c"/>
+<text x="18" y="75" text-anchor="start" fill="#8c8c8c" font-size="15">I</text>
+<line x1="98" y1="166" x2="39.77480084550964" y2="180.11519979502796" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="32,182 40.7,184.0 38.8,176.2" fill="#8c8c8c"/>
+<text x="18" y="190" text-anchor="start" fill="#8c8c8c" font-size="15">I</text>
+<line x1="166" y1="70" x2="210" y2="70" stroke="#8c8c8c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="214.0" y="75" fill="#8c8c8c" font-size="15" xml:space="preserve"><tspan font-size="15">S</tspan><tspan font-size="11" dy="4">1</tspan><tspan font-size="15" dy="-4"> – cross-section of 1 loop</tspan></text>
+
+<line x1="190" y1="118" x2="190.0" y2="88.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="190,80 186.0,88.0 194.0,88.0" fill="#8c8c8c"/>
+<line x1="190" y1="122" x2="190.0" y2="152.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="190,160 194.0,152.0 186.0,152.0" fill="#8c8c8c"/>
+<text x="198" y="125" text-anchor="start" fill="#8c8c8c" font-size="15">l, N</text>
+</svg>

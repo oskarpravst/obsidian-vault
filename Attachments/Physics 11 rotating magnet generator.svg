@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="315" viewBox="0 0 540 315" font-family="Helvetica, Arial, sans-serif">
+<ellipse cx="170" cy="40" rx="45" ry="9" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="170" cy="55" rx="45" ry="9" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="170" cy="70" rx="45" ry="9" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="170" cy="85" rx="45" ry="9" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="170" cy="100" rx="45" ry="9" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="222.0" y="98" fill="#8c8c8c" font-size="15" xml:space="preserve"><tspan font-size="15">(l, S</tspan><tspan font-size="11" dy="4">1</tspan><tspan font-size="15" dy="-4">, N)</tspan></text>
+
+<line x1="160" y1="160" x2="160.0" y2="30.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="160,22 156.0,30.0 164.0,30.0" fill="#8c8c8c"/>
+<line x1="170" y1="160" x2="170.0" y2="30.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="170,22 166.0,30.0 174.0,30.0" fill="#8c8c8c"/>
+<line x1="180" y1="160" x2="180.0" y2="30.0" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="180,22 176.0,30.0 184.0,30.0" fill="#8c8c8c"/>
+<text x="222.0" y="60" fill="#3b82f6" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="222.7" y1="45.8" x2="228.2" y2="45.8" stroke="#3b82f6" stroke-width="1.1"/>
+<polygon points="230.2,45.8 226.2,43.4 226.2,48.1" fill="#3b82f6"/>
+<path d="M 180,22 C 330,-10 340,300 190,300 C 182,300 180,270 180,232" stroke="#8c8c8c" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<path d="M 160,22 C 10,-10 0,300 150,300 C 158,300 160,270 160,232" stroke="#8c8c8c" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<line x1="297.5" y1="140" x2="297.5" y2="156.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="297.5,164 301.5,156.0 293.5,156.0" fill="#8c8c8c"/>
+<line x1="42.5" y1="140" x2="42.5" y2="156.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="42.5,164 46.5,156.0 38.5,156.0" fill="#8c8c8c"/>
+<rect x="150" y="160" width="40" height="36" fill="#3b82f6" fill-opacity="0.25"/>
+<rect x="150" y="160" width="40" height="72" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="196" y="172" text-anchor="start" fill="#3b82f6" font-size="13">N</text>
+<text x="196" y="230" text-anchor="start" fill="#3b82f6" font-size="13">S</text>
+<circle cx="170" cy="196" r="3" fill="#8c8c8c"/>
+<line x1="170" y1="196" x2="120.0" y2="196.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="112,196 120.0,200.0 120.0,192.0" fill="#8c8c8c"/>
+<text x="108" y="190" text-anchor="end" fill="#8c8c8c" font-size="13">axis (os)</text>
+<path d="M 210,216 A 30,30 0 0 0 210,176" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="211" y1="178" x2="211.31519189844286" y2="179.89115139065714" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="210,172 207.4,180.5 215.3,179.2" fill="#f59e0b"/>
+<text x="228" y="200" text-anchor="start" fill="#f59e0b" font-size="15">φ(t)</text>
+<text x="228" y="222" text-anchor="start" fill="#8c8c8c" font-size="13">rotates, so φ changes</text>
+<text x="370.0" y="40" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">Φ</tspan><tspan font-size="11" dy="4">m</tspan><tspan font-size="15" dy="-4"> = N · S</tspan><tspan font-size="11" dy="4">1</tspan><tspan font-size="15" dy="-4"> · B · cos φ</tspan></text>
+
+<ellipse cx="440" cy="180" rx="50" ry="15" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="398" y1="240" x2="435.80223097682097" y2="107.69219158112658" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="438,100 432.0,106.6 439.6,108.8" fill="#8c8c8c"/>
+<line x1="420" y1="240" x2="457.80223097682097" y2="107.69219158112658" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="460,100 454.0,106.6 461.6,108.8" fill="#8c8c8c"/>
+<line x1="442" y1="240" x2="479.80223097682097" y2="107.69219158112658" stroke="#8c8c8c" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="482,100 476.0,106.6 483.6,108.8" fill="#8c8c8c"/>
+<line x1="440" y1="180" x2="440.0" y2="113.0" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="440,105 436.0,113.0 444.0,113.0" fill="#f59e0b"/>
+<text x="417.7" y="112" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">n</tspan></text>
+<line x1="418.3" y1="97.8" x2="423.8" y2="97.8" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="425.8,97.8 421.8,95.3 421.8,100.2" fill="#f59e0b"/>
+<path d="M 440,150 A 30,30 0 0 1 448,151" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="452" y="150" text-anchor="start" fill="#f59e0b" font-size="14">φ</text>
+</svg>

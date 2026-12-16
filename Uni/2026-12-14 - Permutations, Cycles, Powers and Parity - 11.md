@@ -320,6 +320,7 @@ which gives $11\ 4\ 3\ 1\ 9\ 7$. That is $5 + 4 = 9$ neighbour swaps, an **odd**
 - [[2026-11-16 - Graph of a Relation, Operations, Closures and Equivalence Relations - 7]]: [[Composition of Relations|relational product]], [[Inverse Relation|inverse relation]], graph of a relation
 - [[2026-11-30 - Divisibility, Euclidean Algorithm, Diophantine Equations and Prime Numbers - 9]]: [[Greatest Common Divisor|gcd]] and [[Least Common Multiple|lcm]], used for powers and the order of a permutation
 - [[Permutation]], [[Symmetric Group]], [[Cycle Notation]], [[Transposition]], [[Parity of a Permutation]], [[Inversion]]
+- Exercises: [[Sources/discrete_structures/photoNotes/vaje/vaje11.pdf|vaje 11]]
 
 ## Sources
 

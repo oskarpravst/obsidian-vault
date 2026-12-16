@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="175" viewBox="0 0 400 175" font-family="Helvetica, Arial, sans-serif">
+<polyline points="60,65 60,30 200,30 200,60" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<polyline points="200,120 200,150 142,150" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<polyline points="118,150 60,150 60,115" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<rect x="50" y="65" width="20" height="50" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="30" y="95" text-anchor="start" fill="#8c8c8c" font-size="15">R</text>
+<path d="M 200,60 a 6.0,6.0 0 0 1 0,12.0 a 6.0,6.0 0 0 1 0,12.0 a 6.0,6.0 0 0 1 0,12.0 a 6.0,6.0 0 0 1 0,12.0 a 6.0,6.0 0 0 1 0,12.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="130" cy="150" r="12" stroke="#8c8c8c" stroke-width="1.6" fill="none"/>
+<text x="130" y="155" text-anchor="middle" fill="#8c8c8c" font-size="13">U</text>
+<line x1="240" y1="115" x2="240.0" y2="73.0" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="240,65 236.0,73.0 244.0,73.0" fill="#3b82f6"/>
+<text x="250.0" y="85" fill="#3b82f6" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="250.7" y1="70.8" x2="256.2" y2="70.8" stroke="#3b82f6" stroke-width="1.1"/>
+<polygon points="258.2,70.8 254.2,68.3 254.2,73.2" fill="#3b82f6"/>
+<text x="250.0" y="110" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">W</tspan><tspan font-size="11" dy="4">m</tspan><tspan font-size="15" dy="-4"> &gt; 0</tspan></text>
+
+<text x="250" y="140" text-anchor="start" fill="#8c8c8c" font-size="13">by Lenz’s rule we</text>
+<text x="250" y="157" text-anchor="start" fill="#8c8c8c" font-size="13">get the current back</text>
+</svg>
