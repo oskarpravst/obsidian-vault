@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="200" viewBox="0 0 250 200" font-family="Helvetica, Arial, sans-serif">
+<line x1="44.9442515451962" y1="33.39917293732239" x2="115.05574845480379" y2="81.60082706267761" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="40.0" y1="36.0" x2="40.0" y2="124.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="114.7705467772527" y1="87.94156743779536" x2="45.229453222747296" y2="127.05843256220464" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="126.0" y1="85.0" x2="204.0" y2="85.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="40" cy="30" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="40" cy="130" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="120" cy="85" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="210" cy="85" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="200" cy="30" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="40" y="18" text-anchor="middle" fill="#8c8c8c" font-size="15">u</text>
+<text x="40" y="152" text-anchor="middle" fill="#8c8c8c" font-size="15">w</text>
+<text x="120" y="72" text-anchor="middle" fill="#8c8c8c" font-size="15">v</text>
+<text x="224" y="90" text-anchor="start" fill="#8c8c8c" font-size="15">x</text>
+<text x="214" y="35" text-anchor="start" fill="#8c8c8c" font-size="15">y</text>
+<circle cx="54.832754635588614" cy="40.19751881196717" r="3.5" stroke="#f59e0b" stroke-width="1.5" fill="#f59e0b"/>
+<circle cx="105.16724536441139" cy="74.80248118803283" r="3.5" stroke="#f59e0b" stroke-width="1.5" fill="#f59e0b"/>
+<circle cx="40.0" cy="48.0" r="3.5" stroke="#f59e0b" stroke-width="1.5" fill="#f59e0b"/>
+<circle cx="40.0" cy="112.0" r="3.5" stroke="#f59e0b" stroke-width="1.5" fill="#f59e0b"/>
+<circle cx="104.31164033175811" cy="93.82470231338607" r="3.5" stroke="#f59e0b" stroke-width="1.5" fill="#f59e0b"/>
+<circle cx="55.68835966824189" cy="121.17529768661393" r="3.5" stroke="#f59e0b" stroke-width="1.5" fill="#f59e0b"/>
+<circle cx="138.0" cy="85.0" r="3.5" stroke="#f59e0b" stroke-width="1.5" fill="#f59e0b"/>
+<circle cx="192.0" cy="85.0" r="3.5" stroke="#f59e0b" stroke-width="1.5" fill="#f59e0b"/>
+<text x="125" y="185" text-anchor="middle" fill="#f59e0b" font-size="13">Σ deg(v) = 2 + 3 + 2 + 1 + 0 = 8 = 2 · 4</text>
+</svg>

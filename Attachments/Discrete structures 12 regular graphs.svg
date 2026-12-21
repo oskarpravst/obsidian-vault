@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="335" viewBox="0 0 440 335" font-family="Helvetica, Arial, sans-serif">
+<circle cx="40" cy="40" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="90" cy="30" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="30" cy="80" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="80" cy="90" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="60" y="125" text-anchor="middle" fill="#8c8c8c" font-size="13">0-regular</text>
+<line x1="150.0" y1="41.0" x2="150.0" y2="79.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="190.0" y1="41.0" x2="190.0" y2="79.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="150" cy="35" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="150" cy="85" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="190" cy="35" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="190" cy="85" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="170" y="125" text-anchor="middle" fill="#8c8c8c" font-size="13">1-regular</text>
+<line x1="255.97022314125994" y1="39.402977685874006" x2="294.0297768587401" y2="35.597022314125994" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="300.597022314126" y1="40.970223141259936" x2="304.402977685874" y2="79.02977685874006" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="299.0297768587401" y1="85.597022314126" x2="260.9702231412599" y2="89.402977685874" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="254.40297768587402" y1="84.02977685874006" x2="250.59702231412598" y2="45.970223141259936" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="250" cy="40" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="300" cy="35" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="305" cy="85" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="255" cy="90" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="340.0" y1="41.0" x2="340.0" y2="84.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="345.0943396226415" y1="86.83018867924528" x2="379.9056603773585" y2="65.16981132075472" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="379.85504244572473" y1="58.91302546743484" x2="345.14495755427527" y2="38.08697453256516" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="340" cy="35" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="340" cy="90" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="385" cy="62" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="318" y="125" text-anchor="middle" fill="#8c8c8c" font-size="13">2-regular</text>
+<line x1="56.0" y1="210.0" x2="134.0" y2="210.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="140.0" y1="216.0" x2="140.0" y2="294.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="134.0" y1="300.0" x2="56.0" y2="300.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="50.0" y1="294.0" x2="50.0" y2="216.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="101.0" y1="170.0" x2="179.0" y2="170.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="185.0" y1="176.0" x2="185.0" y2="254.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="179.0" y1="260.0" x2="101.0" y2="260.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="95.0" y1="254.0" x2="95.0" y2="176.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="54.48445591210196" y1="206.0138169670205" x2="90.51554408789804" y2="173.9861830329795" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="144.48445591210196" y1="206.0138169670205" x2="180.51554408789804" y2="173.9861830329795" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="144.48445591210196" y1="296.0138169670205" x2="180.51554408789804" y2="263.9861830329795" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="54.48445591210196" y1="296.0138169670205" x2="90.51554408789804" y2="263.9861830329795" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="50" cy="210" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="140" cy="210" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="140" cy="300" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="50" cy="300" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="95" cy="170" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="185" cy="170" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="185" cy="260" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="95" cy="260" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="95" cy="210" r="9" stroke="#f59e0b" stroke-width="1.4" fill="none"/>
+<line x1="105" y1="202" x2="207.230621676387" y2="176.90702922488683" stroke="#f59e0b" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="215,175 206.3,173.0 208.2,180.8" fill="#f59e0b"/>
+<text x="220" y="168" text-anchor="start" fill="#f59e0b" font-size="12">flaw of the drawing (slabost risbe):</text>
+<text x="220" y="184" text-anchor="start" fill="#f59e0b" font-size="12">the crossing is not a vertex</text>
+<text x="140" y="320" text-anchor="middle" fill="#8c8c8c" font-size="13">cubic graph (3-regular)</text>
+<line x1="333.0" y1="195.19615242270663" x2="387.6217782649107" y2="289.80384757729337" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="384.6217782649107" y1="295.0" x2="275.3782217350893" y2="295.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="272.3782217350893" y1="289.80384757729337" x2="327.0" y2="195.19615242270663" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="327.0" y1="282.80384757729337" x2="308.75128869403574" y2="251.19615242270663" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="311.75128869403574" y1="246.0" x2="348.24871130596426" y2="246.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="351.24871130596426" y1="251.19615242270663" x2="333.0" y2="282.80384757729337" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="335.9603956067927" y1="288.68824720161166" x2="384.661382658118" y2="294.31175279838834" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="324.0396043932073" y1="288.68824720161166" x2="275.338617341882" y2="294.31175279838834" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="308.1354469367528" y1="240.49402238710653" x2="327.6158417572829" y2="195.50597761289347" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="302.1750513299601" y1="250.8177304112818" x2="272.9544590991649" y2="290.1822695887182" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="351.8645530632472" y1="240.49402238710653" x2="332.3841582427171" y2="195.50597761289347" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="357.8249486700399" y1="250.8177304112818" x2="387.0455409008351" y2="290.1822695887182" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="330.0" cy="190.0" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="390.6217782649107" cy="295.0" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="269.3782217350893" cy="295.0" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="330.0" cy="288.0" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="305.75128869403574" cy="246.0" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<circle cx="354.24871130596426" cy="246.0" r="6" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="330" y="320" text-anchor="middle" fill="#8c8c8c" font-size="13">4-regular (octahedron?)</text>
+</svg>
