@@ -76,3 +76,6 @@ Programming practice through projects that simulate or implement concepts from m
 	- Concepts: [[Recursion|recursion]], [[Method|methods]]
 	- Lecture: [[2026-10-29 - Methods and Recursion - 4]]; exercises [[2026-11-02 - Exercises for Methods and Recursion - 4]]
 	- Book: [[Sources/programming_1/knjiga_koncna.pdf#page=131|Java od začetka]], 4.5 *Rekurzija*
+
+
+naredi calendar app basically z razredom Cas in naredi da naredi display in da preveri ce imas takrat cas.
