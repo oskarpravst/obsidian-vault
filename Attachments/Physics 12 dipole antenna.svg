@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="250" viewBox="0 0 500 250" font-family="Helvetica, Arial, sans-serif">
+<line x1="140" y1="50" x2="140" y2="230" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="140" cy="116.0" rx="7" ry="7.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="140" cy="128.0" rx="7" ry="7.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="140" cy="140.0" rx="7" ry="7.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="140" cy="152.0" rx="7" ry="7.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="140" cy="140" rx="90" ry="50" stroke="#10b981" stroke-width="1.4" fill="none"/>
+<ellipse cx="140" cy="140" rx="55" ry="30" stroke="#10b981" stroke-width="1.4" fill="none"/>
+<text x="60.0" y="82" fill="#10b981" font-size="14" xml:space="preserve"><tspan font-size="14">B</tspan></text>
+<line x1="60.6" y1="68.7" x2="65.6" y2="68.7" stroke="#10b981" stroke-width="1.1"/>
+<polygon points="67.6,68.7 63.6,66.3 63.6,71.1" fill="#10b981"/>
+<path d="M 144,55 C 190,55 190,225 144,225" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="165.0" y="50" fill="#f59e0b" font-size="14" xml:space="preserve"><tspan font-size="14">E</tspan></text>
+<line x1="165.6" y1="36.7" x2="170.6" y2="36.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="172.6,36.7 168.6,34.3 168.6,39.1" fill="#f59e0b"/>
+<path d="M 260,70 C 330,40 330,140 280,150 C 230,160 230,240 290,215 C 330,200 300,100 260,70" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="300" y1="140" x2="297.94028500029066" y2="148.23885999883734" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="296,156 301.8,149.2 294.1,147.3" fill="#f59e0b"/>
+<text x="320.0" y="90" fill="#f59e0b" font-size="14" xml:space="preserve"><tspan font-size="14">E</tspan></text>
+<line x1="320.6" y1="76.7" x2="325.6" y2="76.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="327.6,76.7 323.6,74.3 323.6,79.1" fill="#f59e0b"/>
+<text x="360" y="120" text-anchor="start" fill="#8c8c8c" font-size="14">dipole antenna</text>
+<text x="360" y="140" text-anchor="start" fill="#8c8c8c" font-size="13">(dipolna antena)</text>
+</svg>

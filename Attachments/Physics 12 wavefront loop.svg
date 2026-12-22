@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="260" viewBox="0 0 530 260" font-family="Helvetica, Arial, sans-serif">
+<line x1="30" y1="120" x2="30.0" y2="78.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="30,70 26.0,78.0 34.0,78.0" fill="#8c8c8c"/>
+<text x="22" y="75" text-anchor="end" fill="#8c8c8c" font-size="15">y</text>
+<line x1="30" y1="120" x2="59.34314575050762" y2="90.65685424949238" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="65,85 56.5,87.8 62.2,93.5" fill="#8c8c8c"/>
+<text x="70" y="83" text-anchor="start" fill="#8c8c8c" font-size="15">x</text>
+<line x1="30" y1="120" x2="67.0" y2="120.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="75,120 67.0,116.0 67.0,124.0" fill="#8c8c8c"/>
+<text x="80" y="125" text-anchor="start" fill="#8c8c8c" font-size="15">z</text>
+<polyline points="120,200 330,200 400,130 190,130 120,200" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<line x1="250" y1="200" x2="320" y2="130" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="290" y="80" text-anchor="middle" fill="#a855f7" font-size="13">wavefront (valovno čelo)</text>
+<text x="257.1" y="98" fill="#a855f7" font-size="13" xml:space="preserve"><tspan font-size="13">E</tspan><tspan font-size="13"> = 0, </tspan><tspan font-size="13">B</tspan><tspan font-size="13"> = 0</tspan></text>
+<line x1="257.7" y1="85.7" x2="262.2" y2="85.7" stroke="#a855f7" stroke-width="1.1"/>
+<polygon points="264.2,85.7 260.2,83.2 260.2,88.1" fill="#a855f7"/>
+<line x1="294.2" y1="85.7" x2="298.7" y2="85.7" stroke="#a855f7" stroke-width="1.1"/>
+<polygon points="300.7,85.7 296.7,83.2 296.7,88.1" fill="#a855f7"/>
+<line x1="150" y1="170" x2="150.0" y2="113.0" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+<polygon points="150,105 146.0,113.0 154.0,113.0" fill="#10b981"/>
+<text x="132.2" y="100" fill="#10b981" font-size="14" xml:space="preserve"><tspan font-size="14">B</tspan></text>
+<line x1="132.8" y1="86.7" x2="137.8" y2="86.7" stroke="#10b981" stroke-width="1.1"/>
+<polygon points="139.8,86.7 135.8,84.3 135.8,89.1" fill="#10b981"/>
+<line x1="150" y1="170" x2="184.34314575050763" y2="135.65685424949237" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="190,130 181.5,132.8 187.2,138.5" fill="#f59e0b"/>
+<text x="193.0" y="128" fill="#f59e0b" font-size="14" xml:space="preserve"><tspan font-size="14">E</tspan></text>
+<line x1="193.6" y1="114.7" x2="198.6" y2="114.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="200.6,114.7 196.6,112.3 196.6,117.1" fill="#f59e0b"/>
+<line x1="165" y1="185" x2="217.0" y2="185.0" stroke="#ef4444" stroke-width="2" stroke-linecap="round"/>
+<polygon points="225,185 217.0,181.0 217.0,189.0" fill="#ef4444"/>
+<text x="205.0" y="178" fill="#ef4444" font-size="14" xml:space="preserve"><tspan font-size="14">c</tspan></text>
+<line x1="205.6" y1="164.7" x2="209.9" y2="164.7" stroke="#ef4444" stroke-width="1.1"/>
+<polygon points="211.9,164.7 207.9,162.3 207.9,167.1" fill="#ef4444"/>
+<line x1="310" y1="165" x2="310.0" y2="133.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="310,125 306.0,133.0 314.0,133.0" fill="#8c8c8c"/>
+<text x="318.0" y="130" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">n</tspan></text>
+<line x1="318.6" y1="116.7" x2="323.6" y2="116.7" stroke="#8c8c8c" stroke-width="1.1"/>
+<polygon points="325.6,116.7 321.6,114.3 321.6,119.1" fill="#8c8c8c"/>
+<line x1="260" y1="130" x2="282.0" y2="130.0" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="290,130 282.0,126.0 282.0,134.0" fill="#3b82f6"/>
+<text x="268.0" y="122" fill="#3b82f6" font-size="13" xml:space="preserve"><tspan font-size="13">d</tspan><tspan font-size="13">s</tspan></text>
+<line x1="275.7" y1="109.7" x2="279.6" y2="109.7" stroke="#3b82f6" stroke-width="1.1"/>
+<polygon points="281.6,109.7 277.6,107.2 277.6,112.1" fill="#3b82f6"/>
+<text x="410.0" y="175" fill="#3b82f6" font-size="14" xml:space="preserve"><tspan font-size="14">∂S</tspan></text>
+
+<text x="300" y="222" text-anchor="start" fill="#3b82f6" font-size="14">S</text>
+<text x="140" y="195" text-anchor="end" fill="#3b82f6" font-size="14">a</text>
+<text x="80" y="172" text-anchor="start" fill="#8c8c8c" font-size="15"></text>
+<path d="M 120,210 Q 185.0,228 250,210" stroke="#8c8c8c" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+<text x="177.6" y="242" fill="#8c8c8c" font-size="14" xml:space="preserve"><tspan font-size="14">c·t</tspan></text>
+
+<text x="410" y="140" text-anchor="start" fill="#3b82f6" font-size="14">metal loop</text>
+<text x="410" y="158" text-anchor="start" fill="#3b82f6" font-size="12">(kovinska zanka)</text>
+</svg>

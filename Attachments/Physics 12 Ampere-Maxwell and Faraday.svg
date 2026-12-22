@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="225" viewBox="0 0 600 225" font-family="Helvetica, Arial, sans-serif">
+<text x="140" y="22" text-anchor="middle" fill="#8c8c8c" font-size="14">Ampère–Maxwell (I = 0)</text>
+<ellipse cx="140" cy="160" rx="90" ry="26" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="85" y1="165" x2="88.66345608411056" y2="77.99291800237421" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="89,70 84.7,77.8 92.7,78.2" fill="#f59e0b"/>
+<line x1="115" y1="165" x2="118.66345608411056" y2="77.99291800237421" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="119,70 114.7,77.8 122.7,78.2" fill="#f59e0b"/>
+<line x1="145" y1="165" x2="148.66345608411055" y2="77.99291800237421" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="149,70 144.7,77.8 152.7,78.2" fill="#f59e0b"/>
+<line x1="175" y1="165" x2="178.66345608411055" y2="77.99291800237421" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="179,70 174.7,77.8 182.7,78.2" fill="#f59e0b"/>
+<line x1="200" y1="165" x2="203.66345608411055" y2="77.99291800237421" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="204,70 199.7,77.8 207.7,78.2" fill="#f59e0b"/>
+<text x="215.0" y="70" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">E</tspan></text>
+<line x1="215.7" y1="55.8" x2="221.2" y2="55.8" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="223.2,55.8 219.2,53.4 219.2,58.1" fill="#f59e0b"/>
+<line x1="130" y1="186" x2="152.0" y2="186.0" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+<polygon points="160,186 152.0,182.0 152.0,190.0" fill="#10b981"/>
+<text x="129.8" y="210" fill="#10b981" font-size="14" xml:space="preserve"><tspan font-size="14">B</tspan><tspan font-size="14">, d</tspan><tspan font-size="14">s</tspan></text>
+<line x1="130.4" y1="196.7" x2="135.5" y2="196.7" stroke="#10b981" stroke-width="1.1"/>
+<polygon points="137.5,196.7 133.5,194.3 133.5,199.1" fill="#10b981"/>
+<line x1="153.7" y1="196.7" x2="158.0" y2="196.7" stroke="#10b981" stroke-width="1.1"/>
+<polygon points="160.0,196.7 156.0,194.3 156.0,199.1" fill="#10b981"/>
+<text x="235.0" y="185" fill="#3b82f6" font-size="14" xml:space="preserve"><tspan font-size="14">∂S</tspan></text>
+
+<text x="65" y="150" text-anchor="start" fill="#3b82f6" font-size="14">S</text>
+<text x="440" y="22" text-anchor="middle" fill="#8c8c8c" font-size="14">Faraday</text>
+<ellipse cx="440" cy="160" rx="90" ry="26" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="385" y1="165" x2="388.6634560841106" y2="77.99291800237421" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="389,70 384.7,77.8 392.7,78.2" fill="#10b981"/>
+<line x1="415" y1="165" x2="418.6634560841106" y2="77.99291800237421" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="419,70 414.7,77.8 422.7,78.2" fill="#10b981"/>
+<line x1="445" y1="165" x2="448.6634560841106" y2="77.99291800237421" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="449,70 444.7,77.8 452.7,78.2" fill="#10b981"/>
+<line x1="475" y1="165" x2="478.6634560841106" y2="77.99291800237421" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="479,70 474.7,77.8 482.7,78.2" fill="#10b981"/>
+<line x1="500" y1="165" x2="503.6634560841106" y2="77.99291800237421" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="504,70 499.7,77.8 507.7,78.2" fill="#10b981"/>
+<text x="515.0" y="70" fill="#10b981" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="515.7" y1="55.8" x2="521.2" y2="55.8" stroke="#10b981" stroke-width="1.1"/>
+<polygon points="523.2,55.8 519.2,53.4 519.2,58.1" fill="#10b981"/>
+<line x1="430" y1="186" x2="452.0" y2="186.0" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="460,186 452.0,182.0 452.0,190.0" fill="#f59e0b"/>
+<text x="429.8" y="210" fill="#f59e0b" font-size="14" xml:space="preserve"><tspan font-size="14">E</tspan><tspan font-size="14">, d</tspan><tspan font-size="14">s</tspan></text>
+<line x1="430.4" y1="196.7" x2="435.5" y2="196.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="437.5,196.7 433.5,194.3 433.5,199.1" fill="#f59e0b"/>
+<line x1="453.7" y1="196.7" x2="458.0" y2="196.7" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="460.0,196.7 456.0,194.3 456.0,199.1" fill="#f59e0b"/>
+<text x="535.0" y="185" fill="#3b82f6" font-size="14" xml:space="preserve"><tspan font-size="14">∂S</tspan></text>
+
+<text x="365" y="150" text-anchor="start" fill="#3b82f6" font-size="14">S</text>
+</svg>

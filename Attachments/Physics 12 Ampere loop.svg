@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 360 210" font-family="Helvetica, Arial, sans-serif">
+<line x1="20" y1="100" x2="322.0" y2="100.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="330,100 322.0,96.0 322.0,104.0" fill="#8c8c8c"/>
+<text x="335" y="96" text-anchor="start" fill="#8c8c8c" font-size="16">I</text>
+<ellipse cx="110" cy="100" rx="16" ry="40" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="250" cy="100" rx="16" ry="40" stroke="#3b82f6" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<line x1="110" y1="60" x2="250" y2="60" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="110" y1="140" x2="250" y2="140" stroke="#3b82f6" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="96" y1="80" x2="97.80223097682098" y2="73.69219158112658" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="100,66 94.0,72.6 101.6,74.8" fill="#f59e0b"/>
+<text x="75.8" y="54" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">B</tspan></text>
+<line x1="76.5" y1="39.8" x2="82.0" y2="39.8" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="84.0,39.8 80.0,37.4 80.0,42.1" fill="#f59e0b"/>
+<text x="78.0" y="160" fill="#3b82f6" font-size="15" xml:space="preserve"><tspan font-size="15">∂S</tspan></text>
+
+<text x="180" y="165" text-anchor="middle" fill="#3b82f6" font-size="15">S</text>
+<text x="60" y="195" text-anchor="start" fill="#8c8c8c" font-size="13">walk along a field line (sprehod po silnici)</text>
+</svg>

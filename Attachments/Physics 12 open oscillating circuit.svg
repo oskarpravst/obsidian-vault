@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="330" viewBox="0 0 520 330" font-family="Helvetica, Arial, sans-serif">
+<line x1="170" y1="60" x2="230" y2="60" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+<text x="160" y="64" text-anchor="end" fill="#ef4444" font-size="16">+</text>
+<line x1="200" y1="60" x2="200" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<ellipse cx="200" cy="116.0" rx="8" ry="7.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="200" cy="128.0" rx="8" ry="7.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="200" cy="140.0" rx="8" ry="7.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="200" cy="152.0" rx="8" ry="7.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<ellipse cx="200" cy="164.0" rx="8" ry="7.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<line x1="200" y1="170" x2="200" y2="300" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="170" y1="300" x2="230" y2="300" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+<text x="160" y="305" text-anchor="end" fill="#3b82f6" font-size="16">−</text>
+<path d="M 192,62 C 140,40 140,320 192,298" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M 208,62 C 260,40 260,320 208,298" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M 192,62 C 90,40 90,320 192,298" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M 208,62 C 310,40 310,320 208,298" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M 192,62 C 40,40 40,320 192,298" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M 208,62 C 360,40 360,320 208,298" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="120" y1="175" x2="120.0" y2="182.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="120,190 124.0,182.0 116.0,182.0" fill="#f59e0b"/>
+<line x1="280" y1="175" x2="280.0" y2="182.0" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="280,190 284.0,182.0 276.0,182.0" fill="#f59e0b"/>
+<text x="350.0" y="110" fill="#f59e0b" font-size="15" xml:space="preserve"><tspan font-size="15">E</tspan></text>
+<line x1="350.7" y1="95.8" x2="356.2" y2="95.8" stroke="#f59e0b" stroke-width="1.1"/>
+<polygon points="358.2,95.8 354.2,93.3 354.2,98.2" fill="#f59e0b"/>
+<ellipse cx="200" cy="125" rx="30" ry="10" stroke="#10b981" stroke-width="1.4" fill="none"/>
+<ellipse cx="200" cy="125" rx="55" ry="17" stroke="#10b981" stroke-width="1.4" fill="none"/>
+<text x="222.0" y="112" fill="#10b981" font-size="13" xml:space="preserve"><tspan font-size="13">B</tspan></text>
+<line x1="222.6" y1="99.7" x2="227.1" y2="99.7" stroke="#10b981" stroke-width="1.1"/>
+<polygon points="229.1,99.7 225.1,97.2 225.1,102.1" fill="#10b981"/>
+<text x="380" y="140" text-anchor="start" fill="#8c8c8c" font-size="14">this is an antenna</text>
+<text x="380" y="160" text-anchor="start" fill="#8c8c8c" font-size="13">(to je antena)</text>
+</svg>
