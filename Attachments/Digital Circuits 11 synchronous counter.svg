@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="290" viewBox="0 0 820 290" font-family="Helvetica, Arial, sans-serif">
+<rect x="70" y="90" width="80" height="90" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="76" y="115" text-anchor="start" fill="#3b82f6" font-size="13">j</text>
+<polyline points="70,128 80,135 70,142" stroke="#3b82f6" stroke-width="1.6" fill="none"/>
+<text x="76" y="165" text-anchor="start" fill="#3b82f6" font-size="13">k</text>
+<text x="116.0" y="140.0" text-anchor="middle" fill="#3b82f6" font-size="13">JK</text>
+<text x="144" y="115" text-anchor="end" fill="#3b82f6" font-size="13">q</text>
+<line x1="150" y1="110" x2="175" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="154" y="102" text-anchor="start" fill="#f59e0b" font-size="15">D</text>
+<rect x="270" y="90" width="80" height="90" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="276" y="115" text-anchor="start" fill="#3b82f6" font-size="13">j</text>
+<polyline points="270,128 280,135 270,142" stroke="#3b82f6" stroke-width="1.6" fill="none"/>
+<text x="276" y="165" text-anchor="start" fill="#3b82f6" font-size="13">k</text>
+<text x="316.0" y="140.0" text-anchor="middle" fill="#3b82f6" font-size="13">JK</text>
+<text x="344" y="115" text-anchor="end" fill="#3b82f6" font-size="13">q</text>
+<line x1="350" y1="110" x2="375" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="354" y="102" text-anchor="start" fill="#f59e0b" font-size="15">C</text>
+<rect x="470" y="90" width="80" height="90" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="476" y="115" text-anchor="start" fill="#3b82f6" font-size="13">j</text>
+<polyline points="470,128 480,135 470,142" stroke="#3b82f6" stroke-width="1.6" fill="none"/>
+<text x="476" y="165" text-anchor="start" fill="#3b82f6" font-size="13">k</text>
+<text x="516.0" y="140.0" text-anchor="middle" fill="#3b82f6" font-size="13">JK</text>
+<text x="544" y="115" text-anchor="end" fill="#3b82f6" font-size="13">q</text>
+<line x1="550" y1="110" x2="575" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="554" y="102" text-anchor="start" fill="#f59e0b" font-size="15">B</text>
+<rect x="670" y="90" width="80" height="90" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="676" y="115" text-anchor="start" fill="#3b82f6" font-size="13">j</text>
+<polyline points="670,128 680,135 670,142" stroke="#3b82f6" stroke-width="1.6" fill="none"/>
+<text x="676" y="165" text-anchor="start" fill="#3b82f6" font-size="13">k</text>
+<text x="716.0" y="140.0" text-anchor="middle" fill="#3b82f6" font-size="13">JK</text>
+<text x="744" y="115" text-anchor="end" fill="#3b82f6" font-size="13">q</text>
+<line x1="750" y1="110" x2="775" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="754" y="102" text-anchor="start" fill="#f59e0b" font-size="15">A</text>
+<line x1="20" y1="225" x2="658" y2="225" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="20" y="217" text-anchor="start" fill="#8c8c8c" font-size="13">clock (ura)</text>
+<polyline points="58,225 58,135 70,135" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="58" cy="225" r="3" fill="#8c8c8c"/>
+<polyline points="258,225 258,135 270,135" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="258" cy="225" r="3" fill="#8c8c8c"/>
+<polyline points="458,225 458,135 470,135" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="458" cy="225" r="3" fill="#8c8c8c"/>
+<polyline points="658,225 658,135 670,135" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="658" cy="225" r="3" fill="#8c8c8c"/>
+<polyline points="45,70 45,160 70,160" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="45" y1="110" x2="70" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="45" cy="110" r="3" fill="#8c8c8c"/>
+<text x="45" y="62" text-anchor="middle" fill="#8c8c8c" font-size="15">1</text>
+<line x1="175" y1="110" x2="270" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<polyline points="250,110 250,160 270,160" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="250" cy="110" r="3" fill="#8c8c8c"/>
+<path d="M 385,30 L 405.0,30 A 20.0,20.0 0 0 1 405.0,70 L 385,70 Z" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<polyline points="190,110 190,40 385,40" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="190" cy="110" r="3" fill="#8c8c8c"/>
+<polyline points="375,110 375,60 385,60" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<polyline points="425,50.0 450,50.0 450,160 470,160" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="450" y1="110" x2="470" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="450" cy="110" r="3" fill="#8c8c8c"/>
+<path d="M 585,30 L 605.0,30 A 20.0,20.0 0 0 1 605.0,70 L 585,70 Z" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<polyline points="450,40 585,40" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="450" y1="40" x2="450" y2="50.0" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="450" cy="50.0" r="3" fill="#8c8c8c"/>
+<polyline points="575,110 575,60 585,60" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<polyline points="625,50.0 650,50.0 650,160 670,160" stroke="#8c8c8c" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<line x1="650" y1="110" x2="670" y2="110" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="650" cy="110" r="3" fill="#8c8c8c"/>
+<text x="420" y="275" text-anchor="middle" fill="#8c8c8c" font-size="13">all cells change at the same time (vsi se istočasno spremenijo)</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="260" viewBox="0 0 680 260" font-family="Helvetica, Arial, sans-serif">
+<polyline points="40,180.0 55,152.46999611630199 70,137.12433950200997 85,126.07270936020662 100,118.67399193397574 115,114.29920297593584 130,111.96950887171373 145,110.43295739039247 160,108.39755030670564 175,104.8074251601098 190,99.07659769845394 205,91.21583082094439 220,81.8181918918313 235,71.90506802038917 250,62.66933555166377 265,55.177955121361435 280,50.106417533766184" stroke="#3b82f6" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polyline points="40,180.0 55,180.0 55,152.46999611630199 70,152.46999611630199 70,137.12433950200997 85,137.12433950200997 85,126.07270936020662 100,126.07270936020662 100,118.67399193397574 115,118.67399193397574 115,114.29920297593584 130,114.29920297593584 130,111.96950887171373 145,111.96950887171373 145,110.43295739039247 160,110.43295739039247 160,108.39755030670564 175,108.39755030670564 175,104.8074251601098 190,104.8074251601098 190,99.07659769845394 205,99.07659769845394 205,91.21583082094439 220,91.21583082094439 220,81.8181918918313 235,81.8181918918313 235,71.90506802038917 250,71.90506802038917 250,62.66933555166377 265,62.66933555166377 265,55.177955121361435 280,55.177955121361435 280,50.106417533766184" stroke="#8c8c8c" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<circle cx="40" cy="180.0" r="3" stroke="#3b82f6" stroke-width="1.6" fill="#3b82f6"/>
+<circle cx="280" cy="50.106417533766184" r="3" stroke="#3b82f6" stroke-width="1.6" fill="#3b82f6"/>
+<text x="36" y="198.0" text-anchor="middle" fill="#8c8c8c" font-size="13">(a, b)</text>
+<text x="288" y="46.106417533766184" text-anchor="start" fill="#8c8c8c" font-size="13">(c, d)</text>
+<line x1="40" y1="215" x2="80" y2="215" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="40" y1="209" x2="40" y2="221" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="80" y1="209" x2="80" y2="221" stroke="#8c8c8c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="60" y="207" text-anchor="middle" fill="#8c8c8c" font-size="13">1</text>
+<text x="100" y="220" text-anchor="start" fill="#ef4444" font-size="13">not ok (ni ok)</text>
+<text x="40" y="245" text-anchor="start" fill="#8c8c8c" font-size="12">sum of segment lengths (vsota dolžin segmentov)</text>
+<path d="M 372.0,187.4 A 130,130 0 0 1 612.6,145.0" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<polyline points="371.97499210841295,187.42573690329905 387.41669750802293,145.0 425.435063274364,103.51023424243108 477.4257369032991,81.97499210841295 533.6464758633277,84.42964258242112 583.5623892592502,110.41422239453286 612.5833024919771,145.0" stroke="#8c8c8c" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<line x1="371.97499210841295" y1="187.42573690329905" x2="375.79525201708543" y2="165.75996633703048" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="377.18443743842084,157.8815043129328 371.9,165.1 379.7,166.5" fill="#f59e0b"/>
+<circle cx="371.97499210841295" cy="187.42573690329905" r="2.5" stroke="#8c8c8c" stroke-width="1.2" fill="#8c8c8c"/>
+<line x1="387.41669750802293" y1="145.0" x2="398.41669750802293" y2="125.94744111674235" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="402.41669750802293,119.01923788646684 395.0,123.9 401.9,127.9" fill="#f59e0b"/>
+<circle cx="387.41669750802293" cy="145.0" r="2.5" stroke="#8c8c8c" stroke-width="1.2" fill="#8c8c8c"/>
+<line x1="425.435063274364" y1="103.51023424243108" x2="443.4564082487218" y2="90.89155264270808" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="450.0096246030337,86.3029411518997 441.2,87.6 445.8,94.2" fill="#f59e0b"/>
+<circle cx="425.435063274364" cy="103.51023424243108" r="2.5" stroke="#8c8c8c" stroke-width="1.2" fill="#8c8c8c"/>
+<line x1="477.4257369032991" y1="81.97499210841295" x2="499.09150746956766" y2="78.15473219974048" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="506.9699694936653,76.76554677840504 498.4,74.2 499.8,82.1" fill="#f59e0b"/>
+<circle cx="477.4257369032991" cy="81.97499210841295" r="2.5" stroke="#8c8c8c" stroke-width="1.2" fill="#8c8c8c"/>
+<line x1="533.6464758633277" y1="84.42964258242112" x2="554.8968440416872" y2="90.12366157467658" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="562.6242506519998,92.19421393549675 555.9,86.3 553.9,94.0" fill="#f59e0b"/>
+<circle cx="533.6464758633277" cy="84.42964258242112" r="2.5" stroke="#8c8c8c" stroke-width="1.2" fill="#8c8c8c"/>
+<line x1="583.5623892592502" y1="110.41422239453286" x2="600.4153670078678" y2="124.55554980763672" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="606.5437225528195,129.69785068512903 603.0,121.5 597.8,127.6" fill="#f59e0b"/>
+<circle cx="583.5623892592502" cy="110.41422239453286" r="2.5" stroke="#8c8c8c" stroke-width="1.2" fill="#8c8c8c"/>
+<line x1="612.5833024919771" y1="145.0" x2="623.5833024919771" y2="164.05255888325766" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="627.5833024919771,170.98076211353316 627.0,162.1 620.1,166.1" fill="#f59e0b"/>
+<circle cx="612.5833024919771" cy="145.0" r="2.5" stroke="#8c8c8c" stroke-width="1.2" fill="#8c8c8c"/>
+<text x="381.97499210841295" y="217.42573690329905" text-anchor="start" fill="#f59e0b" font-size="12">tangents (tangente)</text>
+<text x="405.0" y="41.97499210841295" fill="#f59e0b" font-size="12" xml:space="preserve"><tspan font-size="12">γ(t</tspan><tspan font-size="9" dy="4">0</tspan><tspan font-size="12" dy="-4">), γ'(t</tspan><tspan font-size="9" dy="4">0</tspan><tspan font-size="12" dy="-4">) = (x'(t</tspan><tspan font-size="9" dy="4">0</tspan><tspan font-size="12" dy="-4">), y'(t</tspan><tspan font-size="9" dy="4">0</tspan><tspan font-size="12" dy="-4">))</tspan></text>
+
+</svg>
