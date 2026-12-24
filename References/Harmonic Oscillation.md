@@ -46,6 +46,7 @@ $$\ddot{\varphi} + \frac{mgr_*}{J}\varphi = 0 \implies t_0 = 2\pi\sqrt{\frac{J}{
 
 - [[2026-11-03 - Angular Momentum, Kepler's Laws, Precession and Oscillations - 5]] — projection of circular motion, mass on a spring, $\omega = \sqrt{k/m}$ (Physics)
 - [[2026-11-10 - Physical Pendulum, Waves and Electrostatics - 6]] — physical and mathematical pendulum, damping, resonance, energy (Physics)
+- [[2026-12-22 - Power Transmission, LC Circuit, Maxwell's Correction and Electromagnetic Waves - 12]] — LC circuit, $\ddot{q} + \frac{1}{LC}q = 0$ (Physics)
 - [[Differential Equation]], [[Circular Motion]], [[Moment of Inertia]], [[Torque]], [[Potential Energy]], [[Resonance]], [[Wave]]
 
 ## Sources

@@ -43,10 +43,12 @@ $$\neg(A \Rightarrow B) \sim \neg(\neg A \lor B) \sim \neg\neg A \land \neg B \s
 ## Connections
 
 - [[2026-10-05 - Propositional Logic - 1]] — definition, theorem, properties of $\sim$, the laws (Discrete structures)
-- [[2026-10-12 - Normal Forms and Complete Sets of Connectives - 2]] — laws 8–12, counterexample, normal forms $A \sim A_{DNO}$ (Discrete structures)
-- [[2026-10-26 - Predicate Formulas, Scope of Quantifiers and Laws of Predicate Logic - 4]] — equivalent predicate formulas (Discrete structures)
 - [[2026-10-11 - Boolean Algebra - 1]] — equation and table are equivalent representations (Introduction to Digital Circuits)
+- [[2026-10-12 - Normal Forms and Complete Sets of Connectives - 2]] — laws 8–12, counterexample, normal forms $A \sim A_{DNO}$ (Discrete structures)
 - [[2026-10-15 - Complete Normal Forms and Logic Functions - 2]] — the connective "equivalence" $x_1 \equiv x_2$ as XNOR (Introduction to Digital Circuits)
+- [[2026-10-26 - Predicate Formulas, Scope of Quantifiers and Laws of Predicate Logic - 4]] — equivalent predicate formulas (Discrete structures)
+- [[2026-11-16 - Graph of a Relation, Operations, Closures and Equivalence Relations - 7]] — equivalence of formulas as an equivalence relation (Discrete structures)
+- [[2026-11-23 - Partial Orders, Functions and Cardinality of Sets - 8]] — the relation $\vdash$ on formulas (Discrete structures)
 - [[Tautology]], [[Contradiction]], [[De Morgan's Laws]], [[Contraposition]], [[Boolean Algebra]]
 
 ## Sources

@@ -54,6 +54,8 @@ jshell> System.out.println(t[t.length]);
 - [[2026-09-22 - Introduction to Academic Studies - 0]] — open question about changing arrays (Programming 1)
 - [[2026-11-05 - Arrays, Searching and Sorting - 5]] — arrays, default values, for-each, searching, sorting, sieve, memoization (Programming 1)
 - [[2026-11-09 - Exercises for Arrays, Searching and Sorting - 5]] — reading input into an array (Programming 1)
+- [[2026-11-12 - Reference Types, 2D Arrays and Classes - 6]] — arrays as reference types, two-dimensional arrays (Programming 1)
+- [[2026-11-16 - Exercises for Reference Types, 2D Arrays and Classes - 6]] — three-dimensional array `int[][][]` (Volitve) (Programming 1)
 - [[Enhanced For Loop]], [[Binary Search]], [[Linear Search]], [[Insertion Sort]], [[Sieve of Eratosthenes]], [[Two-dimensional Array]], [[Sequence]]
 
 ## Sources

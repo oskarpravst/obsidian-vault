@@ -51,6 +51,10 @@ which turns $m\int \vec{a} \cdot \vec{v}\,dt$ into $\frac{1}{2}mv_k^2 - \frac{1}
 - [[2026-10-13 - Circular Motion and Newton's Laws - 2]] — product rule, $\omega = \dot{\varphi}$, $\alpha = \ddot{\varphi}$ (Physics)
 - [[2026-10-20 - Forces, Work, Energy and Momentum - 3]] — $\frac{d}{dt}(v^2) = 2\,\vec{v} \cdot \vec{a}$ (Physics)
 - [[2026-11-04 - Series and Convergence Tests - 5]] — a power series can be differentiated term by term (Calculus)
+- [[2026-11-18 - Functions of Several Variables, Derivatives and L'Hôpital's Rule - 7]] — definition as the limit of the difference quotient, differentiability, rules (Calculus)
+- [[2026-11-25 - Partial Derivatives, Directional Derivative, Gradient and Gradient Descent - 8]] — partial and directional derivatives, gradient (Calculus)
+- [[2026-12-02 - Taylor Series, Extrema and Convexity - 9]] — applications: Taylor series, extrema, convexity (Calculus)
+- [[2026-12-23 - Definite Integral, Fundamental Theorem and Applications in Geometry - 12]] — fundamental theorem of calculus links the derivative and the integral (Calculus)
 - [[Integral]], [[Circular Motion]], [[Kinetic Energy]]
 
 ## Sources

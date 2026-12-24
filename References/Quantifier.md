@@ -50,6 +50,7 @@ $$\exists x\, S(x) \land \exists x\, L(x) \sim 1 \qquad \text{but} \qquad \exist
 - [[2026-10-19 - Valid Arguments and Inference Rules - 3]] — $\forall$ and $\exists$ turn formulas into propositions (Discrete structures)
 - [[2026-10-26 - Predicate Formulas, Scope of Quantifiers and Laws of Predicate Logic - 4]] — scope, free and bound variables, laws (Discrete structures)
 - [[2026-11-02 - Prenex Normal Form, Sets and Russell's Paradox - 5]] — moving all quantifiers to the front (Discrete structures)
+- [[2026-11-16 - Graph of a Relation, Operations, Closures and Equivalence Relations - 7]] — proof of associativity of composing relations (Discrete structures)
 - [[Predicate Logic]], [[De Morgan's Laws]], [[Prenex Normal Form]], [[Limit of a Sequence]]
 
 ## Sources

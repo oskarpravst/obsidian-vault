@@ -71,8 +71,9 @@ $$v = \omega R = 3\ \text{m/s}, \qquad a_r = \omega^2 R = 6\ \text{m/s}^2$$
 
 - [[2026-10-11 - Physical Quantities and Kinematics - 1]]: uniform circular motion in 2D, $\vec{a} = -\omega^2\vec{r}$ (Physics)
 - [[2026-10-13 - Circular Motion and Newton's Laws - 2]]: angle description, $\omega$, $\alpha$, tangential and radial acceleration, vector form (Physics)
-- [[2026-10-20 - Forces, Work, Energy and Momentum - 3]]: forces in circular motion, centripetal force, satellites, work $= 0$ (Physics)
 - [[2026-10-14 - Polar Form of Complex Numbers - 2]]: polar coordinates $r$, $\varphi$ (Calculus)
+- [[2026-10-20 - Forces, Work, Energy and Momentum - 3]]: forces in circular motion, centripetal force, satellites, work $= 0$ (Physics)
+- [[2026-12-01 - Magnetic Field, Ampère's Law and Lorentz Force - 9]]: charge in a homogeneous magnetic field moves in a circle, $mv = erB$ (Physics)
 - Exercises: [[Sources/physics/photoNotes/vaje/vaje 3.pdf|vaje 3]], task 2.2
 - [[Centripetal Force]], [[Cross Product]], [[Euler's Formula]]
 

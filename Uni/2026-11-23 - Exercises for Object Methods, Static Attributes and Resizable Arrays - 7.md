@@ -11,7 +11,7 @@ week: "7"
 
 These are the lab exercises (*vaje*) for week 7, *Classes and Objects 1* (*Razredi in objekti 1*).
 
-The main task is the [[Class|class]] `Oseba` (person). Each [[Object|object]] stores a person's name, surname, sex and year of birth, plus [[Pointer|pointers]] to two other `Oseba` objects, the father and the mother. Together these objects form a family tree.
+The main task is the [[Class|class]] `Oseba` (person). Each [[Object|object]] stores a person's name, surname, sex and year of birth, plus [[Reference Type|pointers]] to two other `Oseba` objects, the father and the mother. Together these objects form a family tree.
 
 The methods practise three things:
 - **Object methods** that work on `this`: `vrniIme`, `toString`, `starost`.
@@ -342,7 +342,7 @@ My solution (`Oseba.java`) has the first six methods. `jeStarejsaOd` uses an `if
 - Lecture: [[2026-11-19 - Object Methods, Static Attributes and Resizable Arrays - 7]] (object methods, `toString`, static vs. non-static, comparing objects)
 - Previous exercises: [[2026-11-16 - Exercises for Reference Types, 2D Arrays and Classes - 6]] (test classes, library of static methods)
 - Exercises: [[Sources/programming_1/vaje/prog1/p1_vaje07/vaje07.pdf|vaje07]]
-- Related: [[Class]], [[Object]], [[Constructor]], [[Static Method]], [[Pointer]], [[Reference Type]], [[Recursion]], [[Method Overriding]]
+- Related: [[Class]], [[Object]], [[Constructor]], [[Static Method]], [[Reference Type]], [[Recursion]], [[Method Overriding]]
 
 ## Sources
 

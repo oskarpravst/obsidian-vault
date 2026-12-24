@@ -36,6 +36,10 @@ $$f = \lor(0, 1, 2, 8, 10, 11, 14, 15) = \bar{x}_1\bar{x}_2\bar{x}_3 \lor \bar{x
 
 - [[2026-10-22 - Veitch Diagrams, Shannon Expansion and Decomposition - 3]] — the diagram for 1–6 variables, reading functions (Digital circuits)
 - [[2026-11-05 - Minimisation of Switching Functions - 5]] — adjacency across edges, Veitch method of minimisation (Digital circuits)
+- [[2026-11-12 - Minimal Conjunctive Form, Incompletely Specified and Symmetric Functions - 6]] — 5-variable minimisation, MKNO from the negated function (Digital circuits)
+- [[2026-11-19 - Separating and Testing Symmetric Functions, Structural Switching Circuits - 7]] — testing a function for symmetry by counting 1s in the cells (Digital circuits)
+- [[2026-12-10 - Edges of Functions and Memory Cells - 10]] — input functions when realising one memory cell with another (Digital circuits)
+- [[2026-12-17 - JK Cell from D, Counters, Shift Register and Partitions - 11]] — JK cell from a D cell (Digital circuits)
 - [[Venn Diagram]], [[Minterm]], [[Switching Function]], [[Prime Implicant]], [[Quine–McCluskey Algorithm]], [[Disjunctive Normal Form]], [[Truth Table]]
 
 ## Sources

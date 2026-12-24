@@ -58,6 +58,8 @@ $$\frac{1 + 2i}{1 + i} \cdot \frac{1 - i}{1 - i} = \frac{3 + i}{2}$$
 - [[2026-10-11 - Numbers - 1]]: definition, arithmetic, conjugate, absolute value (Calculus)
 - [[2026-10-14 - Polar Form of Complex Numbers - 2]]: polar form, geometry of operations, roots, fundamental theorem of algebra (Calculus)
 - [[2026-10-21 - Spectral Decomposition and Sequences - 3]]: why complex numbers are used, spectral decomposition (Calculus)
+- [[2026-12-15 - Inductance, Alternating Current, Impedance and Transformer - 11]]: complex notation for impedance (Physics)
+- [[2026-12-22 - Power Transmission, LC Circuit, Maxwell's Correction and Electromagnetic Waves - 12]]: impedances in the LC circuit (Physics)
 - [[Euler's Formula]], [[De Moivre's Formula]], [[Fundamental Theorem of Algebra]], [[Discrete Fourier Transform]]
 
 ## Sources

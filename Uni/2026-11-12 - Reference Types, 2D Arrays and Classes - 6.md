@@ -13,7 +13,7 @@ week: "6"
 
 ## Main Idea
 
-A variable of an array type does not hold the array itself, but a [[Pointer|pointer]] (*kazalec*) to it. Java has two kinds of data types: [[Primitive Type|primitive types]] (*primitivni tipi*) hold the value, [[Reference Type|reference types]] (*referenčni tipi*) hold an address. Copying a variable (also when passing it to a [[Method|method]]) always copies its value, so for a reference type only the address is copied.
+A variable of an array type does not hold the array itself, but a [[Reference Type|pointer]] (*kazalec*) to it. Java has two kinds of data types: [[Primitive Type|primitive types]] (*primitivni tipi*) hold the value, [[Reference Type|reference types]] (*referenčni tipi*) hold an address. Copying a variable (also when passing it to a [[Method|method]]) always copies its value, so for a reference type only the address is copied.
 
 Java has no real [[Two-dimensional Array|two-dimensional arrays]], only arrays of pointers to arrays. Rows exist, columns do not.
 

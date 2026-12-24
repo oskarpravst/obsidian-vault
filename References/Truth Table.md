@@ -53,6 +53,10 @@ $\neg p \lor q$ and $p \Rightarrow q$ have the same column, so $\neg p \lor q \s
 - [[2026-10-15 - Complete Normal Forms and Logic Functions - 2]] — PDNO and PKNO are read from the truth table (Digital circuits)
 - [[2026-10-22 - Veitch Diagrams, Shannon Expansion and Decomposition - 3]] — a Veitch diagram as a rearranged truth table (Digital circuits)
 - [[2026-11-09 - Set Equations, Cartesian Product and Relations - 6]] — the 0/1 table of subsets has $2^n$ rows (Discrete structures)
+- [[2026-11-19 - Separating and Testing Symmetric Functions, Structural Switching Circuits - 7]] — truth table written as a matrix in structural switching circuits (Digital circuits)
+- [[2026-11-26 - Matrix Normal Forms, Encoder, Decoder and Multiplexer - 8]] — complete normal forms from the truth table in matrix notation (Digital circuits)
+- [[2026-12-03 - Demultiplexer, Multiplexer Realisation and Time Operators - 9]] — realising functions with a multiplexer (Digital circuits)
+- [[2026-12-10 - Edges of Functions and Memory Cells - 10]] — excitation tables of memory cells (Digital circuits)
 - [[Disjunctive Normal Form]], [[Conjunctive Normal Form]]
 - [[De Morgan's Laws]]
 

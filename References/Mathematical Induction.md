@@ -54,6 +54,8 @@ $$1 + 2 + \dots + m = \frac{m(m+1)}{2}$$
 - [[2026-10-26 - Predicate Formulas, Scope of Quantifiers and Laws of Predicate Logic - 4]] — predicate formulas are defined inductively (Discrete structures)
 - [[2026-10-28 - Limits of Sequences - 4]] — proving a recursive sequence is monotone and bounded (Calculus)
 - [[2026-10-29 - Methods and Recursion - 4]] — recurrence relation of the Fibonacci numbers (Programming 1)
+- [[2026-11-30 - Divisibility, Euclidean Algorithm, Diophantine Equations and Prime Numbers - 9]] — existence and uniqueness of prime factorisation (strong induction) (Discrete structures)
+- [[2026-12-07 - Euler's Function, Congruences, Euler's Theorem and RSA - 10]] — $a^{\ell(p-1)+1} \equiv a \pmod p$ (Discrete structures)
 - [[Exclusive Or]], [[Functional Completeness]]
 - [[Recursion]] — the programming counterpart: a base case and a step that reduces to a smaller case
 

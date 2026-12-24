@@ -39,6 +39,9 @@ The direct translation (`Fibonacci`) works but is very inefficient, because whol
 - [[2026-10-29 - Methods and Recursion - 4]] — recursive call, Fibonacci (Programming 1)
 - [[2026-11-02 - Exercises for Methods and Recursion - 4]] — recursive `gcd` (Programming 1)
 - [[2026-11-05 - Arrays, Searching and Sorting - 5]] — Fibonacci with memoization (Programming 1)
+- [[2026-11-16 - Exercises for Reference Types, 2D Arrays and Classes - 6]] — recursion with memoization (Programming 1)
+- [[2026-11-23 - Exercises for Object Methods, Static Attributes and Resizable Arrays - 7]] — `jePrednikOd` searches the family tree recursively (Programming 1)
+- [[2026-12-07 - Exercises for Abstract Classes, Type Casting and the Object Class - 9]] — recursion over a directory tree (`poisci`) (Programming 1)
 - [[Method]], [[Fibonacci Sequence]], [[Memoization]], [[Mathematical Induction]], [[Euclidean Algorithm]]
 
 ## Sources

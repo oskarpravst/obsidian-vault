@@ -40,6 +40,10 @@ A natural number is **prime** (*praštevilo*) if it has **exactly two divisors**
 - [[2026-10-22 - Loop Examples, break and switch - 3]] — versions 1–4, checking divisors up to $\sqrt{k}$ (Programming 1)
 - [[2026-10-29 - Methods and Recursion - 4]] — prime numbers with methods (Programming 1)
 - [[2026-11-05 - Arrays, Searching and Sorting - 5]] — the last version: the sieve (Programming 1)
+- [[2026-11-23 - Partial Orders, Functions and Cardinality of Sets - 8]] — levels of the divisibility Hasse diagram count prime factors (Discrete structures)
+- [[2026-11-30 - Divisibility, Euclidean Algorithm, Diophantine Equations and Prime Numbers - 9]] — prime factorisation, fundamental theorem of arithmetic, Euclid's theorem (Discrete structures)
+- [[2026-12-03 - Abstract Classes, Type Casting and the Object Class - 9]] — primes as weights in hash codes (Programming 1)
+- [[2026-12-07 - Euler's Function, Congruences, Euler's Theorem and RSA - 10]] — Euler's function, congruences and RSA (Discrete structures)
 - [[Sieve of Eratosthenes]], [[Nested Loop]], [[Greatest Common Divisor]]
 
 ## Sources

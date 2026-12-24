@@ -41,6 +41,8 @@ This is a minimal sketch of the idea. The class versions are `Fibonacci` (lectur
 - [[2026-10-21 - Spectral Decomposition and Sequences - 3]] — example of a multi-term recursive sequence (Calculus)
 - [[2026-10-29 - Methods and Recursion - 4]] — recursive program, very inefficient (Programming 1)
 - [[2026-11-05 - Arrays, Searching and Sorting - 5]] — Fibonacci with memoization (Programming 1)
+- [[2026-11-12 - Reference Types, 2D Arrays and Classes - 6]] — memoization example (Programming 1)
+- [[2026-11-30 - Exercises for Overloading, Constructors and Inheritance - 8]] — generator object for a generalized Fibonacci sequence (Programming 1)
 - [[Sequence]], [[Recursion]], [[Memoization]], [[Mathematical Induction]]
 
 ## Sources

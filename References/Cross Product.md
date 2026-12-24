@@ -51,6 +51,10 @@ $$\vec{M}_1 = (-\vec{r}) \times (-\vec{F}) = \vec{r} \times \vec{F}, \qquad \vec
 - [[2026-10-27 - Systems of Bodies, Collisions and Rotation - 4]] — torque, force couple, $\vec{M} = mr^2\vec{\alpha}$ (Physics)
 - [[2026-11-03 - Angular Momentum, Kepler's Laws, Precession and Oscillations - 5]] — angular momentum $\vec{\Gamma} = \vec{r} \times \vec{G}$ and torque $\vec{M} = \vec{r} \times \vec{F}$ (Physics)
 - [[2026-11-10 - Physical Pendulum, Waves and Electrostatics - 6]] — torque of gravity on a physical pendulum, $\vec{M}_g = \vec{r}_* \times \vec{F}_g$ (Physics)
+- [[2026-11-17 - Electric Field, Gauss's Law and Capacitors - 7]] — torque on an electric dipole $\vec{M} = \vec{p}_e \times \vec{E}$ (Physics)
+- [[2026-12-01 - Magnetic Field, Ampère's Law and Lorentz Force - 9]] — Lorentz force $e\vec{v}\times\vec{B}$, force on a wire $I\vec{L}\times\vec{B}$, torque on a magnetic dipole (Physics)
+- [[2026-12-08 - Force Between Wires, Magnetic Materials and Induction - 10]] — torque on a current loop $\vec{M}_m = \vec{p}_m\times\vec{B}$ (Physics)
+- [[2026-12-22 - Power Transmission, LC Circuit, Maxwell's Correction and Electromagnetic Waves - 12]] — $\vec{E} = \vec{B}\times\vec{c}$ in an electromagnetic wave (Physics)
 - [[Dot Product]] — the other product of vectors; it gives a number
 - [[Circular Motion]], [[Torque]], [[Moment of Inertia]]
 

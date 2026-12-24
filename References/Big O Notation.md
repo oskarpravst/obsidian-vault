@@ -38,6 +38,7 @@ Let $f, g: \mathbb{N} \to \mathbb{N}$ (*Bachmann–Landau notation*).
 
 - [[2026-10-28 - Limits of Sequences - 4]] — definition of $O$ and $o$, examples, P and NP (Calculus)
 - [[2026-11-05 - Arrays, Searching and Sorting - 5]] — linear search needs up to $n$ steps, binary search about $\log_2 n$ (Programming 1)
+- [[2026-11-18 - Functions of Several Variables, Derivatives and L'Hôpital's Rule - 7]] — comparing $n^2$ and $n\ln n$ with L'Hôpital's rule (Calculus)
 - [[Limit of a Sequence]], [[Binary Search]], [[Time Complexity]], [[P versus NP]]
 
 ## Sources

@@ -41,6 +41,9 @@ $$f = m_1 \lor m_2 \lor m_4 \lor m_7 = \lor(1, 2, 4, 7)$$
 - [[2026-10-22 - Veitch Diagrams, Shannon Expansion and Decomposition - 3]] — the cells of a Veitch diagram are minterms (Digital circuits)
 - [[2026-10-29 - Functionally Complete Systems and Closed Classes - 4]] — PDNO and the Sheffer normal form (Digital circuits)
 - [[2026-11-05 - Minimisation of Switching Functions - 5]] — merging adjacent minterms in Quine's method (Digital circuits)
+- [[2026-11-19 - Separating and Testing Symmetric Functions, Structural Switching Circuits - 7]] — vector of minterms in matrix notation (Digital circuits)
+- [[2026-11-26 - Matrix Normal Forms, Encoder, Decoder and Multiplexer - 8]] — minterms in the matrix normal form, decoder (Digital circuits)
+- [[2026-12-03 - Demultiplexer, Multiplexer Realisation and Time Operators - 9]] — multiplexer and demultiplexer select minterms (Digital circuits)
 - [[Maxterm]], [[Switching Function]], [[Truth Table]], [[De Morgan's Laws]]
 - [[Disjunctive Normal Form]] — the same idea for propositional formulas (Discrete structures)
 

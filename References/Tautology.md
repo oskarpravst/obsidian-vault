@@ -48,6 +48,7 @@ $$((d \Rightarrow o) \land d) \Rightarrow o \sim \dots \sim (d \lor \neg d \lor 
 - [[2026-10-12 - Normal Forms and Complete Sets of Connectives - 2]] — laws $A \lor \neg A \sim 1$, normal form of a tautology (Discrete structures)
 - [[2026-10-19 - Valid Arguments and Inference Rules - 3]] — valid argument ⇔ tautology (Discrete structures)
 - [[2026-10-26 - Predicate Formulas, Scope of Quantifiers and Laws of Predicate Logic - 4]] — valid predicate formulas (Discrete structures)
+- [[2026-11-23 - Partial Orders, Functions and Cardinality of Sets - 8]] — $I \vdash J$ iff $I \Rightarrow J$ is a tautology (Discrete structures)
 - [[Contradiction]], [[Logical Equivalence]], [[Truth Table]], [[Propositional Logic]], [[Conjunctive Normal Form]]
 
 ## Sources

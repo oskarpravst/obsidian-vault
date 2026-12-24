@@ -62,6 +62,7 @@ In everyday language: "not (rain and cold)" means "not rain **or** not cold".
 - [[2026-10-29 - Functionally Complete Systems and Closed Classes - 4]] — swapping conjunction and disjunction in $\{\lor, \land, \neg\}$ (Digital circuits)
 - [[2026-11-02 - Prenex Normal Form, Sets and Russell's Paradox - 5]] — the two De Morgan laws for sets (Discrete structures)
 - [[2026-11-09 - Set Equations, Cartesian Product and Relations - 6]] — simplifying set equations (Discrete structures)
+- [[2026-11-12 - Minimal Conjunctive Form, Incompletely Specified and Symmetric Functions - 6]] — MKNO: negating the minimised negated function (Digital circuits)
 - [[Functional Completeness]]
 - [[Duality]]
 - [[Truth Table]]

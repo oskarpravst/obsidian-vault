@@ -41,6 +41,8 @@ $$\cos t + \sin t = \left(\tfrac{1}{2} - \tfrac{i}{2}\right)e^{it} + \left(\tfra
 
 - [[2026-10-14 - Polar Form of Complex Numbers - 2]]: polar form, multiplication, powers, roots (Calculus)
 - [[2026-10-21 - Spectral Decomposition and Sequences - 3]]: $\cos$ and $\sin$ as exponentials, spectral decomposition (Calculus)
+- [[2026-12-02 - Taylor Series, Extrema and Convexity - 9]]: derived from the Taylor series (Calculus)
+- [[2026-12-15 - Inductance, Alternating Current, Impedance and Transformer - 11]]: complex notation for alternating current and impedance (Physics)
 - [[Complex Number]], [[De Moivre's Formula]], [[Discrete Fourier Transform]]
 - [[Circular Motion]]: $t \mapsto r e^{i\omega t}$ traces the same circle as $\vec{r}(t) = (r\cos\omega t,\ r\sin\omega t)$ (Physics)
 

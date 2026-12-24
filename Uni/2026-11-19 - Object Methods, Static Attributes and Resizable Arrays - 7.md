@@ -27,7 +27,7 @@ Arrays have a fixed size. A [[Dynamic Array|resizable array]] (*raztegljiva tabe
 
 Methods are what lets us get to the objects. The first one is the [[Constructor|constructor]] (*konstruktor*): it does not create anything, it only sets the initial values of what has already been created (by `new`).
 
-Through `this` the constructor accesses the object. The result of `new` is a [[Pointer|pointer]] (*kazalec*), not the object.
+Through `this` the constructor accesses the object. The result of `new` is a [[Reference Type|pointer]] (*kazalec*), not the object.
 
 ### Static and non-static methods
 

@@ -34,6 +34,7 @@ The **scope** of a variable is the part of the program where it can be used: fro
 
 - [[2026-10-22 - Loop Examples, break and switch - 3]] — `do` loop and `switch` (Programming 1)
 - [[2026-10-29 - Methods and Recursion - 4]] — local variables of a method (Programming 1)
+- [[2026-11-12 - Reference Types, 2D Arrays and Classes - 6]] — memoization table outside the method (Programming 1)
 - [[Block]], [[Variable]], [[Method]], [[Parameter]]
 
 ## Sources

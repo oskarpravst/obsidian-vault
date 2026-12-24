@@ -61,6 +61,8 @@ $$
 
 - [[2026-10-12 - Normal Forms and Complete Sets of Connectives - 2]] — KNO from a truth table and its simplification (Discrete structures)
 - [[2026-10-15 - Complete Normal Forms and Logic Functions - 2]] — PKNO corresponds to the CNF of propositional logic (Digital circuits)
+- [[2026-11-12 - Minimal Conjunctive Form, Incompletely Specified and Symmetric Functions - 6]] — MKNO: minimise the negated function, negate, De Morgan (Digital circuits)
+- [[2026-11-26 - Matrix Normal Forms, Encoder, Decoder and Multiplexer - 8]] — PKNO in matrix notation (Digital circuits)
 - [[Disjunctive Normal Form]]
 - [[Functional Completeness]]
 - [[Truth Table]]

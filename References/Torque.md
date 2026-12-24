@@ -40,6 +40,9 @@ where $\vec{r}$ is the position vector of the point of application of the force 
 - [[2026-10-27 - Systems of Bodies, Collisions and Rotation - 4]] — definition, force couple, $\vec{M} = J\vec{\alpha}$ (Physics)
 - [[2026-11-03 - Angular Momentum, Kepler's Laws, Precession and Oscillations - 5]] — angular impulse, precession of a top (Physics)
 - [[2026-11-10 - Physical Pendulum, Waves and Electrostatics - 6]] — torque of gravity on a physical pendulum (Physics)
+- [[2026-11-17 - Electric Field, Gauss's Law and Capacitors - 7]] — electric dipole in a homogeneous field $\vec{M} = \vec{p}_e\times\vec{E}$ (Physics)
+- [[2026-12-01 - Magnetic Field, Ampère's Law and Lorentz Force - 9]] — compass: magnetic dipole $\vec{M}_m = \vec{p}_m\times\vec{B}$ (Physics)
+- [[2026-12-08 - Force Between Wires, Magnetic Materials and Induction - 10]] — current loop $M_m = ISB\sin\varphi$ (Physics)
 - [[Cross Product]], [[Moment of Inertia]], [[Angular Momentum]], [[Newton's Laws]], [[Work]]
 
 ## Sources

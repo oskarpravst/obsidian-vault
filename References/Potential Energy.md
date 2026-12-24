@@ -46,6 +46,8 @@ Divided by the test charge $e_2$ it gives the potential $V$, and the difference 
 
 - [[2026-10-20 - Forces, Work, Energy and Momentum - 3]] — $\Delta W_p = -A$, $mgh$, elastic energy, the energy theorem (Physics)
 - [[2026-11-10 - Physical Pendulum, Waves and Electrostatics - 6]] — energy of the spring pendulum, electric potential energy, potential and voltage (Physics)
+- [[2026-11-17 - Electric Field, Gauss's Law and Capacitors - 7]] — potential and equipotential surfaces, energy of a dipole (Physics)
+- [[2026-11-24 - Capacitor Energy, Electric Current and Semiconductors - 8]] — energy of a capacitor $W_e = \frac{1}{2}CU^2$ (Physics)
 - [[Work]], [[Conservative Force]], [[Kinetic Energy]], [[Newton's Law of Universal Gravitation]], [[Coulomb's Law]], [[Voltage]], [[Integral]]
 
 ## Sources

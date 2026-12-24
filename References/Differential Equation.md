@@ -29,6 +29,7 @@ A **differential equation** (*diferencialna enačba*) is an equation for an unkn
 
 - [[2026-11-03 - Angular Momentum, Kepler's Laws, Precession and Oscillations - 5]] — mass on a spring, 2nd order equation (Physics)
 - [[2026-11-10 - Physical Pendulum, Waves and Electrostatics - 6]] — physical pendulum, damped and driven oscillation (Physics)
+- [[2026-12-22 - Power Transmission, LC Circuit, Maxwell's Correction and Electromagnetic Waves - 12]] — equation of the LC circuit, wave equation (Physics)
 - [[Harmonic Oscillation]], [[Derivative]], [[Newton's Laws]]
 
 ## Sources

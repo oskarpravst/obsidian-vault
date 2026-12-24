@@ -34,6 +34,7 @@ A force is **conservative** (*konzervativna*) when its [[Work|work]] depends onl
 
 - [[2026-10-20 - Forces, Work, Energy and Momentum - 3]] — dissipative and conservative forces, work of gravity and the spring (Physics)
 - [[2026-11-10 - Physical Pendulum, Waves and Electrostatics - 6]] — the electric force is conservative (Physics)
+- [[2026-11-17 - Electric Field, Gauss's Law and Capacitors - 7]] — electric force, potential and equipotential surfaces (Physics)
 - [[Work]], [[Potential Energy]], [[Friction]], [[Newton's Law of Universal Gravitation]], [[Coulomb's Law]]
 
 ## Sources

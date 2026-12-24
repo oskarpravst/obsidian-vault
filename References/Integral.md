@@ -51,6 +51,9 @@ $$A = \int_{\vec{r}_z}^{\vec{r}_k} \vec{F} \cdot d\vec{s}, \qquad A_{vz} = -k\in
 - [[2026-10-27 - Systems of Bodies, Collisions and Rotation - 4]] — moment of inertia, rocket mass, work of a torque (Physics)
 - [[2026-11-04 - Series and Convergence Tests - 5]] — a power series can be integrated term by term (Calculus)
 - [[2026-11-10 - Physical Pendulum, Waves and Electrostatics - 6]] — electric potential energy as an integral of the force (Physics)
+- [[2026-11-17 - Electric Field, Gauss's Law and Capacitors - 7]] — Gauss's law, voltage $-\int\vec{E}\cdot d\vec{r}$ (Physics)
+- [[2026-11-24 - Capacitor Energy, Electric Current and Semiconductors - 8]] — work of charging a capacitor (Physics)
+- [[2026-12-23 - Definite Integral, Fundamental Theorem and Applications in Geometry - 12]] — definite integral, Riemann sums, fundamental theorem (Calculus)
 - [[Derivative]], [[Work]], [[Impulse]], [[Moment of Inertia]]
 
 ## Sources

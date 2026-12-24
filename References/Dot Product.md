@@ -55,6 +55,10 @@ The frequency vectors $C_k$ of the [[Discrete Fourier Transform|discrete Fourier
 - [[2026-10-21 - Spectral Decomposition and Sequences - 3]]: scalar product of complex vectors, DFT (Calculus)
 - [[2026-11-03 - Angular Momentum, Kepler's Laws, Precession and Oscillations - 5]] — precession: the torque is perpendicular to $\vec{\Gamma}$, so the dot product is $0$ (Physics)
 - [[2026-11-10 - Physical Pendulum, Waves and Electrostatics - 6]] — electric work $\vec{F}_e \cdot d\vec{r}$ (Physics)
+- [[2026-11-17 - Electric Field, Gauss's Law and Capacitors - 7]] — energy of a dipole $W_e = -\vec{p}_e\cdot\vec{E}$, flux $\vec{E}\cdot d\vec{S}$ in Gauss's law (Physics)
+- [[2026-11-24 - Capacitor Energy, Electric Current and Semiconductors - 8]] — current from current density $I = \vec{j}_e\cdot\vec{S}$ (Physics)
+- [[2026-12-01 - Magnetic Field, Ampère's Law and Lorentz Force - 9]] — energy of a magnetic dipole $W_m = -\vec{p}_m\cdot\vec{B}$ (Physics)
+- [[2026-12-08 - Force Between Wires, Magnetic Materials and Induction - 10]] — magnetic flux $\Phi_m = \vec{B}\cdot\vec{S}$ (Physics)
 - [[Cross Product]]: the other product of vectors; it gives a vector
 - [[Work]], [[Circular Motion]], [[Discrete Fourier Transform]]
 

@@ -52,6 +52,7 @@ $A = B \Leftrightarrow A \subseteq B \land B \subseteq A$, and $A \subset B$ is 
 
 - [[2026-11-02 - Prenex Normal Form, Sets and Russell's Paradox - 5]] — giving sets, equality and inclusion, operations, complement, set equalities, Russell's paradox (Discrete structures)
 - [[2026-11-09 - Set Equations, Cartesian Product and Relations - 6]] — systems of set equations, power set, Cartesian product, relations (Discrete structures)
+- [[2026-11-23 - Partial Orders, Functions and Cardinality of Sets - 8]] — cardinality, $|\mathcal{P}A| = 2^{|A|}$, $|A\times B| = |A|\cdot|B|$ (Discrete structures)
 - [[Predicate Logic]], [[Propositional Logic]], [[De Morgan's Laws]], [[Venn Diagram]], [[Russell's Paradox]], [[Power Set]], [[Cartesian Product]], [[Relation]]
 
 ## Sources

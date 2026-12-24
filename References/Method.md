@@ -57,6 +57,8 @@ public static void metoda(int a) {
 - [[2026-11-02 - Exercises for Methods and Recursion - 4]] — splitting tasks into methods (Programming 1)
 - [[2026-11-05 - Arrays, Searching and Sorting - 5]] — methods that take arrays: `izpis`, `poisci`, `uredi` (Programming 1)
 - [[2026-11-09 - Exercises for Arrays, Searching and Sorting - 5]] — lab exercises with methods (Programming 1)
+- [[2026-11-12 - Reference Types, 2D Arrays and Classes - 6]] — methods that take and return arrays (pointers) (Programming 1)
+- [[2026-11-19 - Object Methods, Static Attributes and Resizable Arrays - 7]] — object methods: working with objects through methods (Programming 1)
 - [[Parameter]], [[Return Statement]], [[Variable Scope]], [[Recursion]], [[Method Overloading]]
 
 ## Sources

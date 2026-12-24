@@ -37,6 +37,7 @@ The script writes the gravitational constant as $\kappa$ (*kapa*).
 
 - [[2026-10-20 - Forces, Work, Energy and Momentum - 3]] — the law, the force of gravity on Earth, digging into the Earth, beyond Newton (Physics)
 - [[2026-11-10 - Physical Pendulum, Waves and Electrostatics - 6]] — $W_g = -G\frac{m_1 m_2}{r}$, analogy with the electric force (Physics)
+- [[2026-11-17 - Electric Field, Gauss's Law and Capacitors - 7]] — analogy between the gravitational and the electric field (Physics)
 - [[Newton's Laws]], [[Conservative Force]], [[Potential Energy]], [[Kepler's Laws]], [[Coulomb's Law]], [[Circular Motion]]
 
 ## Sources

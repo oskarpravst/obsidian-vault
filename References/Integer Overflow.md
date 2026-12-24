@@ -56,6 +56,7 @@ $3000000000 - 2^{32} = 3000000000 - 4294967296 = -1294967296$ — one full turn 
 
 - [[2026-10-08 - Introduction to programming - 1]] — numeric types, overflow example, `long` as the solution
 - [[2026-10-19 - Exercises for Control Structures - 2]] — `int` overflow of `potenca` for an 18-digit number (Programming 1)
+- [[2026-11-30 - Exercises for Overloading, Constructors and Inheritance - 8]] — why `int` is enough for results in $[-10^9, 10^9]$ (Programming 1)
 - [[JShell]]
 
 ## Sources

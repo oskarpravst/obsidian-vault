@@ -43,6 +43,7 @@ so $\neg p$ follows.
 - [[2026-10-19 - Valid Arguments and Inference Rules - 3]] — proof by contradiction, RA (Discrete structures)
 - [[2026-10-26 - Predicate Formulas, Scope of Quantifiers and Laws of Predicate Logic - 4]] — unsatisfiable predicate formulas (Discrete structures)
 - [[2026-11-02 - Prenex Normal Form, Sets and Russell's Paradox - 5]] — RA in a predicate-logic proof (Discrete structures)
+- [[2026-11-30 - Divisibility, Euclidean Algorithm, Diophantine Equations and Prime Numbers - 9]] — Euclid's theorem: infinitely many primes (Discrete structures)
 - [[Tautology]], [[Logical Equivalence]], [[Disjunctive Normal Form]]
 
 ## Sources

@@ -46,6 +46,7 @@ Typically $\exists$ goes with $\land$ and $\forall$ goes with $\Rightarrow$.
 - [[2026-10-26 - Predicate Formulas, Scope of Quantifiers and Laws of Predicate Logic - 4]] — scope, free and bound variables, interpretation, laws (Discrete structures)
 - [[2026-11-02 - Prenex Normal Form, Sets and Russell's Paradox - 5]] — prenex normal form, reasoning, sets defined by formulas (Discrete structures)
 - [[2026-11-09 - Set Equations, Cartesian Product and Relations - 6]] — relations as two-place predicates (Discrete structures)
+- [[2026-11-16 - Graph of a Relation, Operations, Closures and Equivalence Relations - 7]] — proof of associativity of composing relations (Discrete structures)
 - [[Propositional Logic]], [[Quantifier]], [[Tautology]], [[Contradiction]], [[De Morgan's Laws]], [[Prenex Normal Form]], [[Set]]
 
 ## Sources

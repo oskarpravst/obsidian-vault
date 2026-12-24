@@ -62,6 +62,9 @@ $$
 - [[2026-10-15 - Complete Normal Forms and Logic Functions - 2]] — PDNO corresponds to the DNF of propositional logic (Digital circuits)
 - [[2026-11-05 - Minimisation of Switching Functions - 5]] — minimising a DNF (Digital circuits)
 - [[2026-11-09 - Set Equations, Cartesian Product and Relations - 6]] — DNF of a set equation, multiplying out each with each (Discrete structures)
+- [[2026-11-12 - Minimal Conjunctive Form, Incompletely Specified and Symmetric Functions - 6]] — MDNO vs MKNO (Digital circuits)
+- [[2026-11-26 - Matrix Normal Forms, Encoder, Decoder and Multiplexer - 8]] — PDNO in matrix notation (Digital circuits)
+- [[2026-12-03 - Demultiplexer, Multiplexer Realisation and Time Operators - 9]] — PDNO realised with a multiplexer (Digital circuits)
 - [[Conjunctive Normal Form]]
 - [[Functional Completeness]]
 - [[Truth Table]]

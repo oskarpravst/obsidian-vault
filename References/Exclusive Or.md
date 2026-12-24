@@ -49,6 +49,8 @@ $1 \nabla 1 \nabla 1 = 1$ (three ones — odd), $1 \nabla 1 \nabla 0 = 0$ (two o
 - [[2026-10-22 - Veitch Diagrams, Shannon Expansion and Decomposition - 3]] — sum modulo 2 in the Boolean difference (Digital circuits)
 - [[2026-10-29 - Functionally Complete Systems and Closed Classes - 4]] — linear functions are written with the sum modulo 2 (Digital circuits)
 - [[2026-11-02 - Prenex Normal Form, Sets and Russell's Paradox - 5]] — symmetric difference of sets (Discrete structures)
+- [[2026-11-19 - Separating and Testing Symmetric Functions, Structural Switching Circuits - 7]] — XOR as a symmetric function (Digital circuits)
+- [[2026-12-10 - Edges of Functions and Memory Cells - 10]] — falling edge of XOR (Digital circuits)
 - [[Sheffer Stroke]], [[Peirce Arrow]], [[Mathematical Induction]]
 
 ## Sources
